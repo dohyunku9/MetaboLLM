@@ -1,0 +1,165 @@
+{
+  "generated_at": "2026-07-25T07:08:41.898541",
+  "model_dir": "base__Qwen_Qwen3-8B",
+  "variant": "unknown",
+  "mode": "all",
+  "is_complete": true,
+  "expected_tasks": [],
+  "found_tasks": [
+    "class_from_metabolite_mcqa",
+    "class_from_reaction_mcqa",
+    "enzyme_description",
+    "formula_to_name_mcqa",
+    "metabolite_description",
+    "metabolite_from_class_mcqa",
+    "metabolite_reaction_mcqa",
+    "metabolite_to_pathway_mcqa",
+    "name_to_formula_mcqa",
+    "name_to_formula_short",
+    "pathway_description",
+    "pathway_to_metabolite_mcqa",
+    "reaction_enzyme_mcqa",
+    "reaction_enzyme_pair_mcqa",
+    "reaction_from_class_mcqa"
+  ],
+  "missing_tasks": [],
+  "mcqa_short": {
+    "class_from_metabolite_mcqa": {
+      "total": 400,
+      "correct": 322,
+      "accuracy": 80.5,
+      "extracted": 400,
+      "extraction_rate": 100.0
+    },
+    "class_from_reaction_mcqa": {
+      "total": 400,
+      "correct": 341,
+      "accuracy": 85.25,
+      "extracted": 400,
+      "extraction_rate": 100.0
+    },
+    "formula_to_name_mcqa": {
+      "total": 200,
+      "correct": 58,
+      "accuracy": 29.0,
+      "extracted": 200,
+      "extraction_rate": 100.0
+    },
+    "metabolite_from_class_mcqa": {
+      "total": 100,
+      "correct": 78,
+      "accuracy": 78.0,
+      "extracted": 100,
+      "extraction_rate": 100.0
+    },
+    "metabolite_reaction_mcqa": {
+      "total": 400,
+      "correct": 280,
+      "accuracy": 70.0,
+      "extracted": 399,
+      "extraction_rate": 99.75
+    },
+    "metabolite_to_pathway_mcqa": {
+      "total": 200,
+      "correct": 159,
+      "accuracy": 79.5,
+      "extracted": 199,
+      "extraction_rate": 99.5
+    },
+    "name_to_formula_mcqa": {
+      "total": 200,
+      "correct": 84,
+      "accuracy": 42.0,
+      "extracted": 200,
+      "extraction_rate": 100.0
+    },
+    "name_to_formula_short": {
+      "total": 200,
+      "correct": 6,
+      "accuracy": 3.0,
+      "extracted": 190,
+      "extraction_rate": 95.0
+    },
+    "pathway_to_metabolite_mcqa": {
+      "total": 200,
+      "correct": 160,
+      "accuracy": 80.0,
+      "extracted": 199,
+      "extraction_rate": 99.5
+    },
+    "reaction_enzyme_mcqa": {
+      "total": 300,
+      "correct": 290,
+      "accuracy": 96.67,
+      "extracted": 299,
+      "extraction_rate": 99.67
+    },
+    "reaction_enzyme_pair_mcqa": {
+      "total": 300,
+      "correct": 280,
+      "accuracy": 93.33,
+      "extracted": 300,
+      "extraction_rate": 100.0
+    },
+    "reaction_from_class_mcqa": {
+      "total": 100,
+      "correct": 64,
+      "accuracy": 64.0,
+      "extracted": 100,
+      "extraction_rate": 100.0
+    }
+  },
+  "long": {
+    "enzyme_description": {
+      "total": 200,
+      "bertscore_precision": 78.48,
+      "bertscore_recall": 83.26,
+      "bertscore_f1": 80.79,
+      "rouge1_precision": 14.88,
+      "rouge1_recall": 51.52,
+      "rouge1_f1": 22.56,
+      "rouge2_precision": 3.72,
+      "rouge2_recall": 13.45,
+      "rouge2_f1": 5.7,
+      "rougeL_precision": 8.77,
+      "rougeL_recall": 31.39,
+      "rougeL_f1": 13.41,
+      "bleu1": 10.7,
+      "bleu2": 4.88
+    },
+    "metabolite_description": {
+      "total": 500,
+      "bertscore_precision": 80.03,
+      "bertscore_recall": 84.72,
+      "bertscore_f1": 82.3,
+      "rouge1_precision": 26.72,
+      "rouge1_recall": 49.2,
+      "rouge1_f1": 31.97,
+      "rouge2_precision": 8.36,
+      "rouge2_recall": 15.11,
+      "rouge2_f1": 9.91,
+      "rougeL_precision": 14.47,
+      "rougeL_recall": 27.92,
+      "rougeL_f1": 17.62,
+      "bleu1": 18.86,
+      "bleu2": 9.38
+    },
+    "pathway_description": {
+      "total": 300,
+      "bertscore_precision": 80.11,
+      "bertscore_recall": 84.6,
+      "bertscore_f1": 82.28,
+      "rouge1_precision": 27.32,
+      "rouge1_recall": 52.34,
+      "rouge1_f1": 34.03,
+      "rouge2_precision": 7.73,
+      "rouge2_recall": 15.22,
+      "rouge2_f1": 9.72,
+      "rougeL_precision": 14.4,
+      "rougeL_recall": 28.9,
+      "rougeL_f1": 18.27,
+      "bleu1": 19.41,
+      "bleu2": 9.57
+    }
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "generated_at": "2026-07-25T07:18:04.931994",
+  "model_dir": "base__meta-llama_Llama-3.2-3B-Instruct",
+  "variant": "unknown",
+  "mode": "all",
+  "is_complete": true,
+  "expected_tasks": [
+    "metakg_mcqa",
+    "pathbank_qa"
+  ],
+  "found_tasks": [
+    "metakg_mcqa",
+    "pathbank_qa"
+  ],
+  "missing_tasks": [],
+  "mcqa_short": {
+    "metakg_mcqa": {
+      "total": 2499,
+      "correct": 1103,
+      "accuracy": 44.14,
+      "extracted": 2499,
+      "extraction_rate": 100.0
+    }
+  },
+  "long": {
+    "pathbank_qa": {
+      "total": 1264,
+      "bertscore_precision": 81.48,
+      "bertscore_recall": 83.77,
+      "bertscore_f1": 82.59,
+      "rouge1_precision": 20.54,
+      "rouge1_recall": 50.6,
+      "rouge1_f1": 26.85,
+      "rouge2_precision": 5.26,
+      "rouge2_recall": 14.04,
+      "rouge2_f1": 7.04,
+      "rougeL_precision": 11.52,
+      "rougeL_recall": 30.56,
+      "rougeL_f1": 15.41,
+      "bleu1": 17.41,
+      "bleu2": 8.5
+    }
+  }
+}

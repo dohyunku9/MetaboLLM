@@ -1,0 +1,44 @@
+{
+  "generated_at": "2026-07-25T07:09:40.524989",
+  "model_dir": "base__OpenMeditron_Meditron3-Qwen2.5-7B",
+  "variant": "unknown",
+  "mode": "all",
+  "is_complete": true,
+  "expected_tasks": [
+    "metakg_mcqa",
+    "pathbank_qa"
+  ],
+  "found_tasks": [
+    "metakg_mcqa",
+    "pathbank_qa"
+  ],
+  "missing_tasks": [],
+  "mcqa_short": {
+    "metakg_mcqa": {
+      "total": 2499,
+      "correct": 1263,
+      "accuracy": 50.54,
+      "extracted": 2499,
+      "extraction_rate": 100.0
+    }
+  },
+  "long": {
+    "pathbank_qa": {
+      "total": 1264,
+      "bertscore_precision": 83.32,
+      "bertscore_recall": 83.49,
+      "bertscore_f1": 83.38,
+      "rouge1_precision": 30.04,
+      "rouge1_recall": 42.81,
+      "rouge1_f1": 31.13,
+      "rouge2_precision": 7.38,
+      "rouge2_recall": 10.78,
+      "rouge2_f1": 7.65,
+      "rougeL_precision": 16.76,
+      "rougeL_recall": 24.85,
+      "rougeL_f1": 17.55,
+      "bleu1": 22.44,
+      "bleu2": 10.47
+    }
+  }
+}

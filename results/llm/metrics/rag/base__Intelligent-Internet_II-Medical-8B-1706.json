@@ -1,0 +1,50 @@
+{
+  "generated_at": "2026-07-31T15:47:11.833037",
+  "model_dir": "base__Intelligent-Internet_II-Medical-8B-1706",
+  "variant": "unknown",
+  "mode": "all",
+  "is_complete": true,
+  "expected_tasks": [],
+  "found_tasks": [
+    "description_no_rag",
+    "description_rag"
+  ],
+  "missing_tasks": [],
+  "mcqa_short": {},
+  "long": {
+    "description_no_rag": {
+      "total": 100,
+      "bertscore_precision": 86.57,
+      "bertscore_recall": 85.13,
+      "bertscore_f1": 85.84,
+      "rouge1_precision": 49.43,
+      "rouge1_recall": 47.02,
+      "rouge1_f1": 48.12,
+      "rouge2_precision": 14.08,
+      "rouge2_recall": 13.34,
+      "rouge2_f1": 13.68,
+      "rougeL_precision": 21.54,
+      "rougeL_recall": 20.48,
+      "rougeL_f1": 20.96,
+      "bleu1": 44.96,
+      "bleu2": 22.72
+    },
+    "description_rag": {
+      "total": 100,
+      "bertscore_precision": 87.02,
+      "bertscore_recall": 85.74,
+      "bertscore_f1": 86.37,
+      "rouge1_precision": 51.54,
+      "rouge1_recall": 50.58,
+      "rouge1_f1": 50.98,
+      "rouge2_precision": 13.29,
+      "rouge2_recall": 13.02,
+      "rouge2_f1": 13.13,
+      "rougeL_precision": 21.76,
+      "rougeL_recall": 21.36,
+      "rougeL_f1": 21.53,
+      "bleu1": 45.65,
+      "bleu2": 22.34
+    }
+  }
+}

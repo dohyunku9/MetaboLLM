@@ -1,0 +1,50 @@
+{
+  "generated_at": "2026-07-31T15:47:40.979069",
+  "model_dir": "base__OpenMeditron_Meditron3-Qwen2.5-7B",
+  "variant": "unknown",
+  "mode": "all",
+  "is_complete": true,
+  "expected_tasks": [],
+  "found_tasks": [
+    "description_no_rag",
+    "description_rag"
+  ],
+  "missing_tasks": [],
+  "mcqa_short": {},
+  "long": {
+    "description_no_rag": {
+      "total": 100,
+      "bertscore_precision": 85.21,
+      "bertscore_recall": 82.37,
+      "bertscore_f1": 83.76,
+      "rouge1_precision": 41.05,
+      "rouge1_recall": 37.03,
+      "rouge1_f1": 38.8,
+      "rouge2_precision": 10.22,
+      "rouge2_recall": 9.15,
+      "rouge2_f1": 9.62,
+      "rougeL_precision": 19.06,
+      "rougeL_recall": 17.15,
+      "rougeL_f1": 17.99,
+      "bleu1": 37.12,
+      "bleu2": 17.14
+    },
+    "description_rag": {
+      "total": 100,
+      "bertscore_precision": 85.66,
+      "bertscore_recall": 83.32,
+      "bertscore_f1": 84.47,
+      "rouge1_precision": 43.68,
+      "rouge1_recall": 40.07,
+      "rouge1_f1": 41.66,
+      "rouge2_precision": 10.01,
+      "rouge2_recall": 9.11,
+      "rouge2_f1": 9.5,
+      "rougeL_precision": 19.9,
+      "rougeL_recall": 18.16,
+      "rougeL_f1": 18.92,
+      "bleu1": 37.03,
+      "bleu2": 16.57
+    }
+  }
+}

@@ -1,0 +1,329 @@
+{
+  "generated_at": "2026-07-31T09:45:01.985779",
+  "models": {
+    "MedGemma-1.5-4B [unknown]": {
+      "pathbank_qa": {
+        "total": 1264,
+        "bertscore_precision": 75.41,
+        "bertscore_recall": 80.88,
+        "bertscore_f1": 78.03,
+        "rouge1_precision": 16.26,
+        "rouge1_recall": 41.86,
+        "rouge1_f1": 21.49,
+        "rouge2_precision": 2.96,
+        "rouge2_recall": 8.1,
+        "rouge2_f1": 3.97,
+        "rougeL_precision": 8.52,
+        "rougeL_recall": 23.42,
+        "rougeL_f1": 11.47,
+        "bleu1": 11.85,
+        "bleu2": 4.72
+      }
+    },
+    "FineMedLM-O1 [unknown]": {
+      "pathbank_qa": {
+        "total": 1264,
+        "bertscore_precision": 81.41,
+        "bertscore_recall": 83.51,
+        "bertscore_f1": 82.43,
+        "rouge1_precision": 17.79,
+        "rouge1_recall": 54.16,
+        "rouge1_f1": 24.59,
+        "rouge2_precision": 4.68,
+        "rouge2_recall": 15.46,
+        "rouge2_f1": 6.61,
+        "rougeL_precision": 9.81,
+        "rougeL_recall": 32.45,
+        "rougeL_f1": 13.87,
+        "bleu1": 15.11,
+        "bleu2": 7.5
+      }
+    },
+    "II-Medical-8B-1706 [unknown]": {
+      "pathbank_qa": {
+        "total": 1264,
+        "bertscore_precision": 82.18,
+        "bertscore_recall": 84.25,
+        "bertscore_f1": 83.17,
+        "rouge1_precision": 26.73,
+        "rouge1_recall": 47.96,
+        "rouge1_f1": 30.04,
+        "rouge2_precision": 6.84,
+        "rouge2_recall": 13.14,
+        "rouge2_f1": 7.89,
+        "rougeL_precision": 14.36,
+        "rougeL_recall": 27.07,
+        "rougeL_f1": 16.33,
+        "bleu1": 20.36,
+        "bleu2": 9.87
+      }
+    },
+    "Qwen2.5-Aloe-Beta-7B [unknown]": {
+      "pathbank_qa": {
+        "total": 1264,
+        "bertscore_precision": 82.48,
+        "bertscore_recall": 84.61,
+        "bertscore_f1": 83.52,
+        "rouge1_precision": 22.16,
+        "rouge1_recall": 54.17,
+        "rouge1_f1": 28.77,
+        "rouge2_precision": 5.68,
+        "rouge2_recall": 14.84,
+        "rouge2_f1": 7.51,
+        "rougeL_precision": 11.65,
+        "rougeL_recall": 30.74,
+        "rougeL_f1": 15.46,
+        "bleu1": 20.24,
+        "bleu2": 10.04
+      }
+    },
+    "Meditron3-Qwen2.5-7B [unknown]": {
+      "pathbank_qa": {
+        "total": 1264,
+        "bertscore_precision": 83.32,
+        "bertscore_recall": 83.49,
+        "bertscore_f1": 83.38,
+        "rouge1_precision": 30.04,
+        "rouge1_recall": 42.81,
+        "rouge1_f1": 31.13,
+        "rouge2_precision": 7.38,
+        "rouge2_recall": 10.78,
+        "rouge2_f1": 7.65,
+        "rougeL_precision": 16.76,
+        "rougeL_recall": 24.85,
+        "rougeL_f1": 17.55,
+        "bleu1": 22.44,
+        "bleu2": 10.47
+      }
+    },
+    "Llama-3.2-3B [unknown]": {
+      "pathbank_qa": {
+        "total": 1264,
+        "bertscore_precision": 81.48,
+        "bertscore_recall": 83.77,
+        "bertscore_f1": 82.59,
+        "rouge1_precision": 20.54,
+        "rouge1_recall": 50.6,
+        "rouge1_f1": 26.85,
+        "rouge2_precision": 5.26,
+        "rouge2_recall": 14.04,
+        "rouge2_f1": 7.04,
+        "rougeL_precision": 11.52,
+        "rougeL_recall": 30.56,
+        "rougeL_f1": 15.41,
+        "bleu1": 17.41,
+        "bleu2": 8.5
+      }
+    },
+    "Gemma-3-4B [unknown]": {
+      "pathbank_qa": {
+        "total": 1264,
+        "bertscore_precision": 78.65,
+        "bertscore_recall": 81.74,
+        "bertscore_f1": 80.16,
+        "rouge1_precision": 15.93,
+        "rouge1_recall": 45.9,
+        "rouge1_f1": 21.79,
+        "rouge2_precision": 2.93,
+        "rouge2_recall": 8.64,
+        "rouge2_f1": 4.02,
+        "rougeL_precision": 8.31,
+        "rougeL_recall": 25.83,
+        "rougeL_f1": 11.6,
+        "bleu1": 12.39,
+        "bleu2": 5.16
+      }
+    },
+    "Qwen3-4B [unknown]": {
+      "pathbank_qa": {
+        "total": 1264,
+        "bertscore_precision": 79.48,
+        "bertscore_recall": 83.73,
+        "bertscore_f1": 81.54,
+        "rouge1_precision": 21.01,
+        "rouge1_recall": 53.26,
+        "rouge1_f1": 27.64,
+        "rouge2_precision": 5.38,
+        "rouge2_recall": 14.62,
+        "rouge2_f1": 7.23,
+        "rougeL_precision": 11.05,
+        "rougeL_recall": 30.18,
+        "rougeL_f1": 14.85,
+        "bleu1": 14.48,
+        "bleu2": 6.61
+      }
+    },
+    "Qwen3-8B [unknown]": {
+      "pathbank_qa": {
+        "total": 1264,
+        "bertscore_precision": 79.44,
+        "bertscore_recall": 83.73,
+        "bertscore_f1": 81.51,
+        "rouge1_precision": 21.83,
+        "rouge1_recall": 54.46,
+        "rouge1_f1": 28.53,
+        "rouge2_precision": 6.02,
+        "rouge2_recall": 16.12,
+        "rouge2_f1": 8.04,
+        "rougeL_precision": 11.67,
+        "rougeL_recall": 31.56,
+        "rougeL_f1": 15.63,
+        "bleu1": 13.42,
+        "bleu2": 6.29
+      }
+    },
+    "CPT-Llama-3.2-3B [unknown]": {
+      "pathbank_qa": {
+        "total": 1264,
+        "bertscore_precision": 82.15,
+        "bertscore_recall": 83.78,
+        "bertscore_f1": 82.93,
+        "rouge1_precision": 19.9,
+        "rouge1_recall": 44.45,
+        "rouge1_f1": 24.47,
+        "rouge2_precision": 6.88,
+        "rouge2_recall": 15.03,
+        "rouge2_f1": 8.37,
+        "rougeL_precision": 13.56,
+        "rougeL_recall": 31.78,
+        "rougeL_f1": 16.91,
+        "bleu1": 18.75,
+        "bleu2": 10.32
+      }
+    },
+    "CPT-Gemma-3-4B [unknown]": {
+      "pathbank_qa": {
+        "total": 1264,
+        "bertscore_precision": 80.63,
+        "bertscore_recall": 83.85,
+        "bertscore_f1": 82.19,
+        "rouge1_precision": 17.84,
+        "rouge1_recall": 54.72,
+        "rouge1_f1": 24.85,
+        "rouge2_precision": 5.29,
+        "rouge2_recall": 17.61,
+        "rouge2_f1": 7.57,
+        "rougeL_precision": 10.13,
+        "rougeL_recall": 33.71,
+        "rougeL_f1": 14.45,
+        "bleu1": 15.13,
+        "bleu2": 7.93
+      }
+    },
+    "CPT-Qwen3-8B [unknown]": {
+      "pathbank_qa": {
+        "total": 1264,
+        "bertscore_precision": 80.34,
+        "bertscore_recall": 83.98,
+        "bertscore_f1": 82.1,
+        "rouge1_precision": 20.65,
+        "rouge1_recall": 55.61,
+        "rouge1_f1": 27.52,
+        "rouge2_precision": 6.11,
+        "rouge2_recall": 17.8,
+        "rouge2_f1": 8.35,
+        "rougeL_precision": 11.6,
+        "rougeL_recall": 33.99,
+        "rougeL_f1": 15.87,
+        "bleu1": 14.38,
+        "bleu2": 7.15
+      }
+    },
+    "CPT-Qwen3-4B [unknown]": {
+      "pathbank_qa": {
+        "total": 1264,
+        "bertscore_precision": 81.52,
+        "bertscore_recall": 85.0,
+        "bertscore_f1": 83.2,
+        "rouge1_precision": 19.87,
+        "rouge1_recall": 55.33,
+        "rouge1_f1": 26.85,
+        "rouge2_precision": 6.8,
+        "rouge2_recall": 20.54,
+        "rouge2_f1": 9.55,
+        "rougeL_precision": 11.99,
+        "rougeL_recall": 36.15,
+        "rougeL_f1": 16.64,
+        "bleu1": 16.69,
+        "bleu2": 9.22
+      }
+    },
+    "MetaboLLM-Llama-3.2-3B [unknown]": {
+      "pathbank_qa": {
+        "total": 1264,
+        "bertscore_precision": 85.52,
+        "bertscore_recall": 84.12,
+        "bertscore_f1": 84.78,
+        "rouge1_precision": 40.12,
+        "rouge1_recall": 36.11,
+        "rouge1_f1": 33.64,
+        "rouge2_precision": 16.54,
+        "rouge2_recall": 15.16,
+        "rouge2_f1": 14.54,
+        "rougeL_precision": 28.63,
+        "rougeL_recall": 26.93,
+        "rougeL_f1": 24.65,
+        "bleu1": 26.3,
+        "bleu2": 16.61
+      }
+    },
+    "MetaboLLM-Gemma-3-4B [unknown]": {
+      "pathbank_qa": {
+        "total": 1264,
+        "bertscore_precision": 81.24,
+        "bertscore_recall": 83.48,
+        "bertscore_f1": 82.31,
+        "rouge1_precision": 14.17,
+        "rouge1_recall": 46.65,
+        "rouge1_f1": 19.92,
+        "rouge2_precision": 5.51,
+        "rouge2_recall": 19.38,
+        "rouge2_f1": 7.99,
+        "rougeL_precision": 10.78,
+        "rougeL_recall": 37.68,
+        "rougeL_f1": 15.47,
+        "bleu1": 14.04,
+        "bleu2": 7.97
+      }
+    },
+    "MetaboLLM-Qwen3-8B [unknown]": {
+      "pathbank_qa": {
+        "total": 1264,
+        "bertscore_precision": 85.62,
+        "bertscore_recall": 84.47,
+        "bertscore_f1": 85.01,
+        "rouge1_precision": 40.59,
+        "rouge1_recall": 37.29,
+        "rouge1_f1": 34.64,
+        "rouge2_precision": 16.67,
+        "rouge2_recall": 15.62,
+        "rouge2_f1": 14.85,
+        "rougeL_precision": 28.21,
+        "rougeL_recall": 26.73,
+        "rougeL_f1": 24.59,
+        "bleu1": 27.15,
+        "bleu2": 16.98
+      }
+    },
+    "MetaboLLM-Qwen3-4B [unknown]": {
+      "pathbank_qa": {
+        "total": 1264,
+        "bertscore_precision": 86.07,
+        "bertscore_recall": 84.4,
+        "bertscore_f1": 85.19,
+        "rouge1_precision": 43.91,
+        "rouge1_recall": 36.02,
+        "rouge1_f1": 35.67,
+        "rouge2_precision": 18.34,
+        "rouge2_recall": 15.72,
+        "rouge2_f1": 15.71,
+        "rougeL_precision": 31.07,
+        "rougeL_recall": 26.47,
+        "rougeL_f1": 25.83,
+        "bleu1": 27.67,
+        "bleu2": 17.61
+      }
+    }
+  },
+  "skipped_models": []
+}

@@ -1,0 +1,44 @@
+{
+  "generated_at": "2026-07-25T07:15:18.952980",
+  "model_dir": "base__google_medgemma-1.5-4b-it",
+  "variant": "unknown",
+  "mode": "all",
+  "is_complete": true,
+  "expected_tasks": [
+    "metakg_mcqa",
+    "pathbank_qa"
+  ],
+  "found_tasks": [
+    "metakg_mcqa",
+    "pathbank_qa"
+  ],
+  "missing_tasks": [],
+  "mcqa_short": {
+    "metakg_mcqa": {
+      "total": 2499,
+      "correct": 1030,
+      "accuracy": 41.22,
+      "extracted": 2498,
+      "extraction_rate": 99.96
+    }
+  },
+  "long": {
+    "pathbank_qa": {
+      "total": 1264,
+      "bertscore_precision": 75.41,
+      "bertscore_recall": 80.88,
+      "bertscore_f1": 78.03,
+      "rouge1_precision": 16.26,
+      "rouge1_recall": 41.86,
+      "rouge1_f1": 21.49,
+      "rouge2_precision": 2.96,
+      "rouge2_recall": 8.1,
+      "rouge2_f1": 3.97,
+      "rougeL_precision": 8.52,
+      "rougeL_recall": 23.42,
+      "rougeL_f1": 11.47,
+      "bleu1": 11.85,
+      "bleu2": 4.72
+    }
+  }
+}

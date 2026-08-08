@@ -1,0 +1,44 @@
+{
+  "generated_at": "2026-07-25T07:26:29.009160",
+  "model_dir": "instruct__google_gemma-3-4b-it__20260217-184920",
+  "variant": "unknown",
+  "mode": "all",
+  "is_complete": true,
+  "expected_tasks": [
+    "metakg_mcqa",
+    "pathbank_qa"
+  ],
+  "found_tasks": [
+    "metakg_mcqa",
+    "pathbank_qa"
+  ],
+  "missing_tasks": [],
+  "mcqa_short": {
+    "metakg_mcqa": {
+      "total": 2499,
+      "correct": 1267,
+      "accuracy": 50.7,
+      "extracted": 2499,
+      "extraction_rate": 100.0
+    }
+  },
+  "long": {
+    "pathbank_qa": {
+      "total": 1264,
+      "bertscore_precision": 81.24,
+      "bertscore_recall": 83.48,
+      "bertscore_f1": 82.31,
+      "rouge1_precision": 14.17,
+      "rouge1_recall": 46.65,
+      "rouge1_f1": 19.92,
+      "rouge2_precision": 5.51,
+      "rouge2_recall": 19.38,
+      "rouge2_f1": 7.99,
+      "rougeL_precision": 10.78,
+      "rougeL_recall": 37.68,
+      "rougeL_f1": 15.47,
+      "bleu1": 14.04,
+      "bleu2": 7.97
+    }
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "generated_at": "2026-07-25T07:08:40.616721",
+  "model_dir": "base__Intelligent-Internet_II-Medical-8B-1706",
+  "variant": "unknown",
+  "mode": "all",
+  "is_complete": true,
+  "expected_tasks": [
+    "metakg_mcqa",
+    "pathbank_qa"
+  ],
+  "found_tasks": [
+    "metakg_mcqa",
+    "pathbank_qa"
+  ],
+  "missing_tasks": [],
+  "mcqa_short": {
+    "metakg_mcqa": {
+      "total": 2499,
+      "correct": 1255,
+      "accuracy": 50.22,
+      "extracted": 2499,
+      "extraction_rate": 100.0
+    }
+  },
+  "long": {
+    "pathbank_qa": {
+      "total": 1264,
+      "bertscore_precision": 82.18,
+      "bertscore_recall": 84.25,
+      "bertscore_f1": 83.17,
+      "rouge1_precision": 26.73,
+      "rouge1_recall": 47.96,
+      "rouge1_f1": 30.04,
+      "rouge2_precision": 6.84,
+      "rouge2_recall": 13.14,
+      "rouge2_f1": 7.89,
+      "rougeL_precision": 14.36,
+      "rougeL_recall": 27.07,
+      "rougeL_f1": 16.33,
+      "bleu1": 20.36,
+      "bleu2": 9.87
+    }
+  }
+}

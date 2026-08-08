@@ -1,0 +1,150 @@
+{
+  "generated_at": "2026-06-24T12:16:09.090453",
+  "models": {
+    "Qwen3-4B-base-no_rag [unknown]": {
+      "description_no_rag": {
+        "total": 100,
+        "bertscore_precision": 86.48,
+        "bertscore_recall": 85.13,
+        "bertscore_f1": 85.8,
+        "rouge1_precision": 50.41,
+        "rouge1_recall": 44.98,
+        "rouge1_f1": 47.47,
+        "rouge2_precision": 14.6,
+        "rouge2_recall": 12.97,
+        "rouge2_f1": 13.72,
+        "rougeL_precision": 23.09,
+        "rougeL_recall": 20.56,
+        "rougeL_f1": 21.72,
+        "bleu1": 44.02,
+        "bleu2": 22.3
+      },
+      "description_rag": {
+        "total": 100,
+        "bertscore_precision": 85.98,
+        "bertscore_recall": 84.48,
+        "bertscore_f1": 85.22,
+        "rouge1_precision": 49.75,
+        "rouge1_recall": 43.45,
+        "rouge1_f1": 46.24,
+        "rouge2_precision": 11.97,
+        "rouge2_recall": 10.41,
+        "rouge2_f1": 11.1,
+        "rougeL_precision": 21.35,
+        "rougeL_recall": 18.62,
+        "rougeL_f1": 19.83,
+        "bleu1": 41.32,
+        "bleu2": 19.88
+      }
+    },
+    "Qwen3-4B-base-rag [unknown]": {
+      "description_no_rag": {
+        "total": 100,
+        "bertscore_precision": 86.41,
+        "bertscore_recall": 84.6,
+        "bertscore_f1": 85.49,
+        "rouge1_precision": 50.07,
+        "rouge1_recall": 43.53,
+        "rouge1_f1": 46.51,
+        "rouge2_precision": 13.5,
+        "rouge2_recall": 11.71,
+        "rouge2_f1": 12.52,
+        "rougeL_precision": 22.3,
+        "rougeL_recall": 19.38,
+        "rougeL_f1": 20.71,
+        "bleu1": 41.7,
+        "bleu2": 20.21
+      },
+      "description_rag": {
+        "total": 100,
+        "bertscore_precision": 87.34,
+        "bertscore_recall": 85.65,
+        "bertscore_f1": 86.48,
+        "rouge1_precision": 55.61,
+        "rouge1_recall": 47.28,
+        "rouge1_f1": 51.03,
+        "rouge2_precision": 14.86,
+        "rouge2_recall": 12.64,
+        "rouge2_f1": 13.64,
+        "rougeL_precision": 24.09,
+        "rougeL_recall": 20.48,
+        "rougeL_f1": 22.11,
+        "bleu1": 43.55,
+        "bleu2": 21.54
+      }
+    },
+    "Qwen3-4B-instruct-no_rag [unknown]": {
+      "description_no_rag": {
+        "total": 100,
+        "bertscore_precision": 88.36,
+        "bertscore_recall": 87.77,
+        "bertscore_f1": 88.06,
+        "rouge1_precision": 62.39,
+        "rouge1_recall": 58.17,
+        "rouge1_f1": 60.12,
+        "rouge2_precision": 23.5,
+        "rouge2_recall": 21.8,
+        "rouge2_f1": 22.59,
+        "rougeL_precision": 30.09,
+        "rougeL_recall": 27.97,
+        "rougeL_f1": 28.96,
+        "bleu1": 54.33,
+        "bleu2": 32.16
+      },
+      "description_rag": {
+        "total": 100,
+        "bertscore_precision": 86.32,
+        "bertscore_recall": 85.74,
+        "bertscore_f1": 86.03,
+        "rouge1_precision": 53.2,
+        "rouge1_recall": 50.38,
+        "rouge1_f1": 51.69,
+        "rouge2_precision": 14.6,
+        "rouge2_recall": 13.75,
+        "rouge2_f1": 14.14,
+        "rougeL_precision": 22.62,
+        "rougeL_recall": 21.41,
+        "rougeL_f1": 21.98,
+        "bleu1": 48.17,
+        "bleu2": 24.82
+      }
+    },
+    "Qwen3-4B-instruct-rag [unknown]": {
+      "description_no_rag": {
+        "total": 100,
+        "bertscore_precision": 87.84,
+        "bertscore_recall": 87.05,
+        "bertscore_f1": 87.44,
+        "rouge1_precision": 59.52,
+        "rouge1_recall": 55.15,
+        "rouge1_f1": 57.19,
+        "rouge2_precision": 21.23,
+        "rouge2_recall": 19.57,
+        "rouge2_f1": 20.35,
+        "rougeL_precision": 28.66,
+        "rougeL_recall": 26.49,
+        "rougeL_f1": 27.5,
+        "bleu1": 51.45,
+        "bleu2": 29.56
+      },
+      "description_rag": {
+        "total": 100,
+        "bertscore_precision": 88.12,
+        "bertscore_recall": 87.46,
+        "bertscore_f1": 87.79,
+        "rouge1_precision": 61.93,
+        "rouge1_recall": 58.32,
+        "rouge1_f1": 60.01,
+        "rouge2_precision": 19.7,
+        "rouge2_recall": 18.48,
+        "rouge2_f1": 19.05,
+        "rougeL_precision": 27.28,
+        "rougeL_recall": 25.67,
+        "rougeL_f1": 26.42,
+        "bleu1": 53.4,
+        "bleu2": 29.25
+      }
+    }
+  },
+  "skipped_models": []
+}

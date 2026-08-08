@@ -1,0 +1,50 @@
+{
+  "generated_at": "2026-07-31T15:48:59.511090",
+  "model_dir": "base__google_medgemma-1.5-4b-it",
+  "variant": "unknown",
+  "mode": "all",
+  "is_complete": true,
+  "expected_tasks": [],
+  "found_tasks": [
+    "description_no_rag",
+    "description_rag"
+  ],
+  "missing_tasks": [],
+  "mcqa_short": {},
+  "long": {
+    "description_no_rag": {
+      "total": 100,
+      "bertscore_precision": 85.75,
+      "bertscore_recall": 83.75,
+      "bertscore_f1": 84.73,
+      "rouge1_precision": 40.98,
+      "rouge1_recall": 43.24,
+      "rouge1_f1": 42.02,
+      "rouge2_precision": 11.95,
+      "rouge2_recall": 12.56,
+      "rouge2_f1": 12.23,
+      "rougeL_precision": 19.11,
+      "rougeL_recall": 20.13,
+      "rougeL_f1": 19.58,
+      "bleu1": 39.99,
+      "bleu2": 20.09
+    },
+    "description_rag": {
+      "total": 100,
+      "bertscore_precision": 85.72,
+      "bertscore_recall": 84.07,
+      "bertscore_f1": 84.89,
+      "rouge1_precision": 43.42,
+      "rouge1_recall": 46.23,
+      "rouge1_f1": 44.66,
+      "rouge2_precision": 10.77,
+      "rouge2_recall": 11.42,
+      "rouge2_f1": 11.05,
+      "rougeL_precision": 18.55,
+      "rougeL_recall": 19.72,
+      "rougeL_f1": 19.07,
+      "bleu1": 39.85,
+      "bleu2": 18.74
+    }
+  }
+}

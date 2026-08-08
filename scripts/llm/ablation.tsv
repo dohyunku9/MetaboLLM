@@ -1,0 +1,23 @@
+# Description-generation ablation: 2x2x2 = 8 cells.
+#
+# Columns (TAB-separated):
+#   input_file    description task fed to rag.generate_descriptions
+#   use_rag       true | false  -- retrieval on/off at generation time
+#   adapter       LoRA adapter, or "-" for base Qwen3-4B
+#   qdrant_slot   dedicated slot (must be unique across concurrent jobs)
+#
+# Output name is derived as <input-base>_<rag|no_rag>_<adapter|no_adapter>.jsonl,
+# matching what run_eval.py's ABLATION_LINKS expects.
+#
+# Qdrant slots 16-23. They must not overlap with the rag track's 1-15 (models.tsv):
+# concurrent jobs sharing a slot corrupt the storage.
+#
+#input_file	use_rag	adapter	qdrant_slot
+data/llm/instruct/Description_generation/test/structure_poor_metabolite_description.jsonl	true	MetaboLLM/MetaboLLM-Qwen3-4B	16
+data/llm/instruct/Description_generation/test/structure_poor_metabolite_description.jsonl	true	-	17
+data/llm/instruct/Description_generation/test/structure_poor_metabolite_description.jsonl	false	MetaboLLM/MetaboLLM-Qwen3-4B	18
+data/llm/instruct/Description_generation/test/structure_poor_metabolite_description.jsonl	false	-	19
+data/llm/instruct/Description_generation/test/structure_rich_metabolite_description.jsonl	true	MetaboLLM/MetaboLLM-Qwen3-4B	20
+data/llm/instruct/Description_generation/test/structure_rich_metabolite_description.jsonl	true	-	21
+data/llm/instruct/Description_generation/test/structure_rich_metabolite_description.jsonl	false	MetaboLLM/MetaboLLM-Qwen3-4B	22
+data/llm/instruct/Description_generation/test/structure_rich_metabolite_description.jsonl	false	-	23

@@ -1,0 +1,138 @@
+{
+  "config_1": {
+    "params": {
+      "model": "mlp",
+      "case": 2,
+      "hidden_dim": 64,
+      "num_layers": 3,
+      "dropout": 0.6,
+      "lr": 0.0003,
+      "weight_decay": 0.01,
+      "epochs": 50,
+      "batch_size": 16,
+      "use_covariates": true
+    },
+    "seeds": {
+      "seed_0": {
+        "val_auc": 0.7627005347593584,
+        "val_accuracy": 0.7388059701492538,
+        "val_sensitivity": 0.7647058823529411,
+        "val_specificity": 0.7121212121212122
+      },
+      "seed_1": {
+        "val_auc": 0.7707219251336898,
+        "val_accuracy": 0.7164179104477612,
+        "val_sensitivity": 0.6617647058823529,
+        "val_specificity": 0.7727272727272727
+      },
+      "seed_2": {
+        "val_auc": 0.7573529411764706,
+        "val_accuracy": 0.7089552238805971,
+        "val_sensitivity": 0.7352941176470589,
+        "val_specificity": 0.6818181818181818
+      },
+      "seed_3": {
+        "val_auc": 0.7406417112299464,
+        "val_accuracy": 0.6940298507462687,
+        "val_sensitivity": 0.6470588235294118,
+        "val_specificity": 0.7424242424242424
+      },
+      "seed_4": {
+        "val_auc": 0.8045900178253119,
+        "val_accuracy": 0.7761194029850746,
+        "val_sensitivity": 0.7205882352941176,
+        "val_specificity": 0.8333333333333334
+      },
+      "seed_5": {
+        "val_auc": 0.7210338680926915,
+        "val_accuracy": 0.6940298507462687,
+        "val_sensitivity": 0.6764705882352942,
+        "val_specificity": 0.7121212121212122
+      },
+      "seed_6": {
+        "val_auc": 0.8634135472370765,
+        "val_accuracy": 0.7985074626865671,
+        "val_sensitivity": 0.7941176470588235,
+        "val_specificity": 0.803030303030303
+      },
+      "seed_7": {
+        "val_auc": 0.8455882352941176,
+        "val_accuracy": 0.7761194029850746,
+        "val_sensitivity": 0.7647058823529411,
+        "val_specificity": 0.7878787878787878
+      },
+      "seed_8": {
+        "val_auc": 0.8337789661319073,
+        "val_accuracy": 0.7761194029850746,
+        "val_sensitivity": 0.7352941176470589,
+        "val_specificity": 0.8181818181818182
+      },
+      "seed_9": {
+        "val_auc": 0.838903743315508,
+        "val_accuracy": 0.7686567164179104,
+        "val_sensitivity": 0.6911764705882353,
+        "val_specificity": 0.8484848484848485
+      },
+      "seed_10": {
+        "val_auc": 0.7925579322638145,
+        "val_accuracy": 0.753731343283582,
+        "val_sensitivity": 0.7794117647058824,
+        "val_specificity": 0.7272727272727273
+      },
+      "seed_11": {
+        "val_auc": 0.821301247771836,
+        "val_accuracy": 0.7686567164179104,
+        "val_sensitivity": 0.7941176470588235,
+        "val_specificity": 0.7424242424242424
+      },
+      "seed_12": {
+        "val_auc": 0.7767379679144385,
+        "val_accuracy": 0.7164179104477612,
+        "val_sensitivity": 0.6617647058823529,
+        "val_specificity": 0.7727272727272727
+      },
+      "seed_13": {
+        "val_auc": 0.8422459893048129,
+        "val_accuracy": 0.8134328358208955,
+        "val_sensitivity": 0.8382352941176471,
+        "val_specificity": 0.7878787878787878
+      },
+      "seed_14": {
+        "val_auc": 0.7952317290552584,
+        "val_accuracy": 0.746268656716418,
+        "val_sensitivity": 0.8088235294117647,
+        "val_specificity": 0.6818181818181818
+      },
+      "seed_15": {
+        "val_auc": 0.7736185383244207,
+        "val_accuracy": 0.7089552238805971,
+        "val_sensitivity": 0.7058823529411765,
+        "val_specificity": 0.7121212121212122
+      },
+      "seed_16": {
+        "val_auc": 0.7468805704099821,
+        "val_accuracy": 0.7238805970149254,
+        "val_sensitivity": 0.75,
+        "val_specificity": 0.696969696969697
+      },
+      "seed_17": {
+        "val_auc": 0.8279857397504455,
+        "val_accuracy": 0.7761194029850746,
+        "val_sensitivity": 0.8382352941176471,
+        "val_specificity": 0.7121212121212122
+      },
+      "seed_18": {
+        "val_auc": 0.7883244206773619,
+        "val_accuracy": 0.746268656716418,
+        "val_sensitivity": 0.6764705882352942,
+        "val_specificity": 0.8181818181818182
+      },
+      "seed_19": {
+        "val_auc": 0.7840909090909093,
+        "val_accuracy": 0.7238805970149254,
+        "val_sensitivity": 0.7205882352941176,
+        "val_specificity": 0.7272727272727273
+      }
+    }
+  }
+}

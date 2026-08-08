@@ -1,0 +1,159 @@
+{
+  "generated_at": "2026-07-31T09:45:01.983672",
+  "models": {
+    "MedGemma-1.5-4B [unknown]": {
+      "metakg_mcqa": {
+        "total": 2499,
+        "correct": 1030,
+        "accuracy": 41.22,
+        "extracted": 2498,
+        "extraction_rate": 99.96
+      }
+    },
+    "FineMedLM-O1 [unknown]": {
+      "metakg_mcqa": {
+        "total": 2499,
+        "correct": 1073,
+        "accuracy": 42.94,
+        "extracted": 2499,
+        "extraction_rate": 100.0
+      }
+    },
+    "II-Medical-8B-1706 [unknown]": {
+      "metakg_mcqa": {
+        "total": 2499,
+        "correct": 1255,
+        "accuracy": 50.22,
+        "extracted": 2499,
+        "extraction_rate": 100.0
+      }
+    },
+    "Qwen2.5-Aloe-Beta-7B [unknown]": {
+      "metakg_mcqa": {
+        "total": 2499,
+        "correct": 1210,
+        "accuracy": 48.42,
+        "extracted": 2490,
+        "extraction_rate": 99.64
+      }
+    },
+    "Meditron3-Qwen2.5-7B [unknown]": {
+      "metakg_mcqa": {
+        "total": 2499,
+        "correct": 1263,
+        "accuracy": 50.54,
+        "extracted": 2499,
+        "extraction_rate": 100.0
+      }
+    },
+    "Llama-3.2-3B [unknown]": {
+      "metakg_mcqa": {
+        "total": 2499,
+        "correct": 1103,
+        "accuracy": 44.14,
+        "extracted": 2499,
+        "extraction_rate": 100.0
+      }
+    },
+    "Gemma-3-4B [unknown]": {
+      "metakg_mcqa": {
+        "total": 2499,
+        "correct": 1150,
+        "accuracy": 46.02,
+        "extracted": 2499,
+        "extraction_rate": 100.0
+      }
+    },
+    "Qwen3-4B [unknown]": {
+      "metakg_mcqa": {
+        "total": 2499,
+        "correct": 1285,
+        "accuracy": 51.42,
+        "extracted": 2499,
+        "extraction_rate": 100.0
+      }
+    },
+    "Qwen3-8B [unknown]": {
+      "metakg_mcqa": {
+        "total": 2499,
+        "correct": 1306,
+        "accuracy": 52.26,
+        "extracted": 2499,
+        "extraction_rate": 100.0
+      }
+    },
+    "CPT-Llama-3.2-3B [unknown]": {
+      "metakg_mcqa": {
+        "total": 2499,
+        "correct": 1097,
+        "accuracy": 43.9,
+        "extracted": 2496,
+        "extraction_rate": 99.88
+      }
+    },
+    "CPT-Gemma-3-4B [unknown]": {
+      "metakg_mcqa": {
+        "total": 2499,
+        "correct": 1107,
+        "accuracy": 44.3,
+        "extracted": 2499,
+        "extraction_rate": 100.0
+      }
+    },
+    "CPT-Qwen3-8B [unknown]": {
+      "metakg_mcqa": {
+        "total": 2499,
+        "correct": 1300,
+        "accuracy": 52.02,
+        "extracted": 2499,
+        "extraction_rate": 100.0
+      }
+    },
+    "CPT-Qwen3-4B [unknown]": {
+      "metakg_mcqa": {
+        "total": 2499,
+        "correct": 1247,
+        "accuracy": 49.9,
+        "extracted": 2499,
+        "extraction_rate": 100.0
+      }
+    },
+    "MetaboLLM-Llama-3.2-3B [unknown]": {
+      "metakg_mcqa": {
+        "total": 2499,
+        "correct": 1190,
+        "accuracy": 47.62,
+        "extracted": 2496,
+        "extraction_rate": 99.88
+      }
+    },
+    "MetaboLLM-Gemma-3-4B [unknown]": {
+      "metakg_mcqa": {
+        "total": 2499,
+        "correct": 1267,
+        "accuracy": 50.7,
+        "extracted": 2499,
+        "extraction_rate": 100.0
+      }
+    },
+    "MetaboLLM-Qwen3-8B [unknown]": {
+      "metakg_mcqa": {
+        "total": 2499,
+        "correct": 1410,
+        "accuracy": 56.42,
+        "extracted": 2499,
+        "extraction_rate": 100.0
+      }
+    },
+    "MetaboLLM-Qwen3-4B [unknown]": {
+      "metakg_mcqa": {
+        "total": 2499,
+        "correct": 1304,
+        "accuracy": 52.18,
+        "extracted": 2499,
+        "extraction_rate": 100.0
+      }
+    }
+  },
+  "skipped_models": []
+}

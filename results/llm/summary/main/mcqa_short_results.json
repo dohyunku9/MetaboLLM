@@ -1,0 +1,1468 @@
+{
+  "generated_at": "2026-07-31T09:44:57.540671",
+  "models": {
+    "MedGemma-1.5-4B [unknown]": {
+      "class_from_metabolite_mcqa": {
+        "total": 400,
+        "correct": 287,
+        "accuracy": 71.75,
+        "extracted": 399,
+        "extraction_rate": 99.75
+      },
+      "class_from_reaction_mcqa": {
+        "total": 400,
+        "correct": 281,
+        "accuracy": 70.25,
+        "extracted": 399,
+        "extraction_rate": 99.75
+      },
+      "formula_to_name_mcqa": {
+        "total": 200,
+        "correct": 50,
+        "accuracy": 25.0,
+        "extracted": 195,
+        "extraction_rate": 97.5
+      },
+      "metabolite_from_class_mcqa": {
+        "total": 100,
+        "correct": 53,
+        "accuracy": 53.0,
+        "extracted": 99,
+        "extraction_rate": 99.0
+      },
+      "metabolite_reaction_mcqa": {
+        "total": 400,
+        "correct": 162,
+        "accuracy": 40.5,
+        "extracted": 392,
+        "extraction_rate": 98.0
+      },
+      "metabolite_to_pathway_mcqa": {
+        "total": 200,
+        "correct": 136,
+        "accuracy": 68.0,
+        "extracted": 200,
+        "extraction_rate": 100.0
+      },
+      "name_to_formula_mcqa": {
+        "total": 200,
+        "correct": 69,
+        "accuracy": 34.5,
+        "extracted": 200,
+        "extraction_rate": 100.0
+      },
+      "name_to_formula_short": {
+        "total": 200,
+        "correct": 3,
+        "accuracy": 1.5,
+        "extracted": 191,
+        "extraction_rate": 95.5
+      },
+      "pathway_to_metabolite_mcqa": {
+        "total": 200,
+        "correct": 99,
+        "accuracy": 49.5,
+        "extracted": 196,
+        "extraction_rate": 98.0
+      },
+      "reaction_enzyme_mcqa": {
+        "total": 300,
+        "correct": 265,
+        "accuracy": 88.33,
+        "extracted": 296,
+        "extraction_rate": 98.67
+      },
+      "reaction_enzyme_pair_mcqa": {
+        "total": 300,
+        "correct": 137,
+        "accuracy": 45.67,
+        "extracted": 300,
+        "extraction_rate": 100.0
+      },
+      "reaction_from_class_mcqa": {
+        "total": 100,
+        "correct": 40,
+        "accuracy": 40.0,
+        "extracted": 100,
+        "extraction_rate": 100.0
+      }
+    },
+    "FineMedLM-O1 [unknown]": {
+      "class_from_metabolite_mcqa": {
+        "total": 400,
+        "correct": 316,
+        "accuracy": 79.0,
+        "extracted": 400,
+        "extraction_rate": 100.0
+      },
+      "class_from_reaction_mcqa": {
+        "total": 400,
+        "correct": 306,
+        "accuracy": 76.5,
+        "extracted": 400,
+        "extraction_rate": 100.0
+      },
+      "formula_to_name_mcqa": {
+        "total": 200,
+        "correct": 66,
+        "accuracy": 33.0,
+        "extracted": 199,
+        "extraction_rate": 99.5
+      },
+      "metabolite_from_class_mcqa": {
+        "total": 100,
+        "correct": 63,
+        "accuracy": 63.0,
+        "extracted": 100,
+        "extraction_rate": 100.0
+      },
+      "metabolite_reaction_mcqa": {
+        "total": 400,
+        "correct": 239,
+        "accuracy": 59.75,
+        "extracted": 396,
+        "extraction_rate": 99.0
+      },
+      "metabolite_to_pathway_mcqa": {
+        "total": 200,
+        "correct": 174,
+        "accuracy": 87.0,
+        "extracted": 199,
+        "extraction_rate": 99.5
+      },
+      "name_to_formula_mcqa": {
+        "total": 200,
+        "correct": 87,
+        "accuracy": 43.5,
+        "extracted": 199,
+        "extraction_rate": 99.5
+      },
+      "name_to_formula_short": {
+        "total": 200,
+        "correct": 4,
+        "accuracy": 2.0,
+        "extracted": 176,
+        "extraction_rate": 88.0
+      },
+      "pathway_to_metabolite_mcqa": {
+        "total": 200,
+        "correct": 123,
+        "accuracy": 61.5,
+        "extracted": 198,
+        "extraction_rate": 99.0
+      },
+      "reaction_enzyme_mcqa": {
+        "total": 300,
+        "correct": 288,
+        "accuracy": 96.0,
+        "extracted": 297,
+        "extraction_rate": 99.0
+      },
+      "reaction_enzyme_pair_mcqa": {
+        "total": 300,
+        "correct": 159,
+        "accuracy": 53.0,
+        "extracted": 300,
+        "extraction_rate": 100.0
+      },
+      "reaction_from_class_mcqa": {
+        "total": 100,
+        "correct": 41,
+        "accuracy": 41.0,
+        "extracted": 100,
+        "extraction_rate": 100.0
+      }
+    },
+    "II-Medical-8B-1706 [unknown]": {
+      "class_from_metabolite_mcqa": {
+        "total": 400,
+        "correct": 310,
+        "accuracy": 77.5,
+        "extracted": 398,
+        "extraction_rate": 99.5
+      },
+      "class_from_reaction_mcqa": {
+        "total": 400,
+        "correct": 307,
+        "accuracy": 76.75,
+        "extracted": 398,
+        "extraction_rate": 99.5
+      },
+      "formula_to_name_mcqa": {
+        "total": 200,
+        "correct": 59,
+        "accuracy": 29.5,
+        "extracted": 198,
+        "extraction_rate": 99.0
+      },
+      "metabolite_from_class_mcqa": {
+        "total": 100,
+        "correct": 74,
+        "accuracy": 74.0,
+        "extracted": 98,
+        "extraction_rate": 98.0
+      },
+      "metabolite_reaction_mcqa": {
+        "total": 400,
+        "correct": 273,
+        "accuracy": 68.25,
+        "extracted": 398,
+        "extraction_rate": 99.5
+      },
+      "metabolite_to_pathway_mcqa": {
+        "total": 200,
+        "correct": 148,
+        "accuracy": 74.0,
+        "extracted": 200,
+        "extraction_rate": 100.0
+      },
+      "name_to_formula_mcqa": {
+        "total": 200,
+        "correct": 89,
+        "accuracy": 44.5,
+        "extracted": 197,
+        "extraction_rate": 98.5
+      },
+      "name_to_formula_short": {
+        "total": 200,
+        "correct": 3,
+        "accuracy": 1.5,
+        "extracted": 180,
+        "extraction_rate": 90.0
+      },
+      "pathway_to_metabolite_mcqa": {
+        "total": 200,
+        "correct": 135,
+        "accuracy": 67.5,
+        "extracted": 197,
+        "extraction_rate": 98.5
+      },
+      "reaction_enzyme_mcqa": {
+        "total": 300,
+        "correct": 279,
+        "accuracy": 93.0,
+        "extracted": 299,
+        "extraction_rate": 99.67
+      },
+      "reaction_enzyme_pair_mcqa": {
+        "total": 300,
+        "correct": 263,
+        "accuracy": 87.67,
+        "extracted": 299,
+        "extraction_rate": 99.67
+      },
+      "reaction_from_class_mcqa": {
+        "total": 100,
+        "correct": 62,
+        "accuracy": 62.0,
+        "extracted": 100,
+        "extraction_rate": 100.0
+      }
+    },
+    "Qwen2.5-Aloe-Beta-7B [unknown]": {
+      "class_from_metabolite_mcqa": {
+        "total": 400,
+        "correct": 319,
+        "accuracy": 79.75,
+        "extracted": 400,
+        "extraction_rate": 100.0
+      },
+      "class_from_reaction_mcqa": {
+        "total": 400,
+        "correct": 303,
+        "accuracy": 75.75,
+        "extracted": 397,
+        "extraction_rate": 99.25
+      },
+      "formula_to_name_mcqa": {
+        "total": 200,
+        "correct": 54,
+        "accuracy": 27.0,
+        "extracted": 195,
+        "extraction_rate": 97.5
+      },
+      "metabolite_from_class_mcqa": {
+        "total": 100,
+        "correct": 68,
+        "accuracy": 68.0,
+        "extracted": 99,
+        "extraction_rate": 99.0
+      },
+      "metabolite_reaction_mcqa": {
+        "total": 400,
+        "correct": 284,
+        "accuracy": 71.0,
+        "extracted": 397,
+        "extraction_rate": 99.25
+      },
+      "metabolite_to_pathway_mcqa": {
+        "total": 200,
+        "correct": 176,
+        "accuracy": 88.0,
+        "extracted": 199,
+        "extraction_rate": 99.5
+      },
+      "name_to_formula_mcqa": {
+        "total": 200,
+        "correct": 77,
+        "accuracy": 38.5,
+        "extracted": 200,
+        "extraction_rate": 100.0
+      },
+      "name_to_formula_short": {
+        "total": 200,
+        "correct": 1,
+        "accuracy": 0.5,
+        "extracted": 192,
+        "extraction_rate": 96.0
+      },
+      "pathway_to_metabolite_mcqa": {
+        "total": 200,
+        "correct": 149,
+        "accuracy": 74.5,
+        "extracted": 197,
+        "extraction_rate": 98.5
+      },
+      "reaction_enzyme_mcqa": {
+        "total": 300,
+        "correct": 294,
+        "accuracy": 98.0,
+        "extracted": 300,
+        "extraction_rate": 100.0
+      },
+      "reaction_enzyme_pair_mcqa": {
+        "total": 300,
+        "correct": 248,
+        "accuracy": 82.67,
+        "extracted": 300,
+        "extraction_rate": 100.0
+      },
+      "reaction_from_class_mcqa": {
+        "total": 100,
+        "correct": 63,
+        "accuracy": 63.0,
+        "extracted": 100,
+        "extraction_rate": 100.0
+      }
+    },
+    "Meditron3-Qwen2.5-7B [unknown]": {
+      "class_from_metabolite_mcqa": {
+        "total": 400,
+        "correct": 323,
+        "accuracy": 80.75,
+        "extracted": 399,
+        "extraction_rate": 99.75
+      },
+      "class_from_reaction_mcqa": {
+        "total": 400,
+        "correct": 309,
+        "accuracy": 77.25,
+        "extracted": 399,
+        "extraction_rate": 99.75
+      },
+      "formula_to_name_mcqa": {
+        "total": 200,
+        "correct": 55,
+        "accuracy": 27.5,
+        "extracted": 198,
+        "extraction_rate": 99.0
+      },
+      "metabolite_from_class_mcqa": {
+        "total": 100,
+        "correct": 71,
+        "accuracy": 71.0,
+        "extracted": 100,
+        "extraction_rate": 100.0
+      },
+      "metabolite_reaction_mcqa": {
+        "total": 400,
+        "correct": 318,
+        "accuracy": 79.5,
+        "extracted": 399,
+        "extraction_rate": 99.75
+      },
+      "metabolite_to_pathway_mcqa": {
+        "total": 200,
+        "correct": 184,
+        "accuracy": 92.0,
+        "extracted": 200,
+        "extraction_rate": 100.0
+      },
+      "name_to_formula_mcqa": {
+        "total": 200,
+        "correct": 84,
+        "accuracy": 42.0,
+        "extracted": 200,
+        "extraction_rate": 100.0
+      },
+      "name_to_formula_short": {
+        "total": 200,
+        "correct": 3,
+        "accuracy": 1.5,
+        "extracted": 187,
+        "extraction_rate": 93.5
+      },
+      "pathway_to_metabolite_mcqa": {
+        "total": 200,
+        "correct": 148,
+        "accuracy": 74.0,
+        "extracted": 200,
+        "extraction_rate": 100.0
+      },
+      "reaction_enzyme_mcqa": {
+        "total": 300,
+        "correct": 294,
+        "accuracy": 98.0,
+        "extracted": 300,
+        "extraction_rate": 100.0
+      },
+      "reaction_enzyme_pair_mcqa": {
+        "total": 300,
+        "correct": 264,
+        "accuracy": 88.0,
+        "extracted": 300,
+        "extraction_rate": 100.0
+      },
+      "reaction_from_class_mcqa": {
+        "total": 100,
+        "correct": 57,
+        "accuracy": 57.0,
+        "extracted": 100,
+        "extraction_rate": 100.0
+      }
+    },
+    "Llama-3.2-3B [unknown]": {
+      "class_from_metabolite_mcqa": {
+        "total": 400,
+        "correct": 290,
+        "accuracy": 72.5,
+        "extracted": 400,
+        "extraction_rate": 100.0
+      },
+      "class_from_reaction_mcqa": {
+        "total": 400,
+        "correct": 251,
+        "accuracy": 62.75,
+        "extracted": 400,
+        "extraction_rate": 100.0
+      },
+      "formula_to_name_mcqa": {
+        "total": 200,
+        "correct": 58,
+        "accuracy": 29.0,
+        "extracted": 192,
+        "extraction_rate": 96.0
+      },
+      "metabolite_from_class_mcqa": {
+        "total": 100,
+        "correct": 74,
+        "accuracy": 74.0,
+        "extracted": 99,
+        "extraction_rate": 99.0
+      },
+      "metabolite_reaction_mcqa": {
+        "total": 400,
+        "correct": 143,
+        "accuracy": 35.75,
+        "extracted": 386,
+        "extraction_rate": 96.5
+      },
+      "metabolite_to_pathway_mcqa": {
+        "total": 200,
+        "correct": 117,
+        "accuracy": 58.5,
+        "extracted": 200,
+        "extraction_rate": 100.0
+      },
+      "name_to_formula_mcqa": {
+        "total": 200,
+        "correct": 69,
+        "accuracy": 34.5,
+        "extracted": 198,
+        "extraction_rate": 99.0
+      },
+      "name_to_formula_short": {
+        "total": 200,
+        "correct": 2,
+        "accuracy": 1.0,
+        "extracted": 196,
+        "extraction_rate": 98.0
+      },
+      "pathway_to_metabolite_mcqa": {
+        "total": 200,
+        "correct": 115,
+        "accuracy": 57.5,
+        "extracted": 195,
+        "extraction_rate": 97.5
+      },
+      "reaction_enzyme_mcqa": {
+        "total": 300,
+        "correct": 279,
+        "accuracy": 93.0,
+        "extracted": 296,
+        "extraction_rate": 98.67
+      },
+      "reaction_enzyme_pair_mcqa": {
+        "total": 300,
+        "correct": 171,
+        "accuracy": 57.0,
+        "extracted": 300,
+        "extraction_rate": 100.0
+      },
+      "reaction_from_class_mcqa": {
+        "total": 100,
+        "correct": 42,
+        "accuracy": 42.0,
+        "extracted": 100,
+        "extraction_rate": 100.0
+      }
+    },
+    "Gemma-3-4B [unknown]": {
+      "class_from_metabolite_mcqa": {
+        "total": 400,
+        "correct": 304,
+        "accuracy": 76.0,
+        "extracted": 400,
+        "extraction_rate": 100.0
+      },
+      "class_from_reaction_mcqa": {
+        "total": 400,
+        "correct": 285,
+        "accuracy": 71.25,
+        "extracted": 400,
+        "extraction_rate": 100.0
+      },
+      "formula_to_name_mcqa": {
+        "total": 200,
+        "correct": 48,
+        "accuracy": 24.0,
+        "extracted": 199,
+        "extraction_rate": 99.5
+      },
+      "metabolite_from_class_mcqa": {
+        "total": 100,
+        "correct": 59,
+        "accuracy": 59.0,
+        "extracted": 100,
+        "extraction_rate": 100.0
+      },
+      "metabolite_reaction_mcqa": {
+        "total": 400,
+        "correct": 176,
+        "accuracy": 44.0,
+        "extracted": 400,
+        "extraction_rate": 100.0
+      },
+      "metabolite_to_pathway_mcqa": {
+        "total": 200,
+        "correct": 123,
+        "accuracy": 61.5,
+        "extracted": 200,
+        "extraction_rate": 100.0
+      },
+      "name_to_formula_mcqa": {
+        "total": 200,
+        "correct": 70,
+        "accuracy": 35.0,
+        "extracted": 200,
+        "extraction_rate": 100.0
+      },
+      "name_to_formula_short": {
+        "total": 200,
+        "correct": 4,
+        "accuracy": 2.0,
+        "extracted": 183,
+        "extraction_rate": 91.5
+      },
+      "pathway_to_metabolite_mcqa": {
+        "total": 200,
+        "correct": 115,
+        "accuracy": 57.5,
+        "extracted": 200,
+        "extraction_rate": 100.0
+      },
+      "reaction_enzyme_mcqa": {
+        "total": 300,
+        "correct": 272,
+        "accuracy": 90.67,
+        "extracted": 300,
+        "extraction_rate": 100.0
+      },
+      "reaction_enzyme_pair_mcqa": {
+        "total": 300,
+        "correct": 193,
+        "accuracy": 64.33,
+        "extracted": 300,
+        "extraction_rate": 100.0
+      },
+      "reaction_from_class_mcqa": {
+        "total": 100,
+        "correct": 41,
+        "accuracy": 41.0,
+        "extracted": 100,
+        "extraction_rate": 100.0
+      }
+    },
+    "Qwen3-4B [unknown]": {
+      "class_from_metabolite_mcqa": {
+        "total": 400,
+        "correct": 316,
+        "accuracy": 79.0,
+        "extracted": 389,
+        "extraction_rate": 97.25
+      },
+      "class_from_reaction_mcqa": {
+        "total": 400,
+        "correct": 323,
+        "accuracy": 80.75,
+        "extracted": 393,
+        "extraction_rate": 98.25
+      },
+      "formula_to_name_mcqa": {
+        "total": 200,
+        "correct": 54,
+        "accuracy": 27.0,
+        "extracted": 187,
+        "extraction_rate": 93.5
+      },
+      "metabolite_from_class_mcqa": {
+        "total": 100,
+        "correct": 74,
+        "accuracy": 74.0,
+        "extracted": 97,
+        "extraction_rate": 97.0
+      },
+      "metabolite_reaction_mcqa": {
+        "total": 400,
+        "correct": 289,
+        "accuracy": 72.25,
+        "extracted": 382,
+        "extraction_rate": 95.5
+      },
+      "metabolite_to_pathway_mcqa": {
+        "total": 200,
+        "correct": 182,
+        "accuracy": 91.0,
+        "extracted": 192,
+        "extraction_rate": 96.0
+      },
+      "name_to_formula_mcqa": {
+        "total": 200,
+        "correct": 83,
+        "accuracy": 41.5,
+        "extracted": 185,
+        "extraction_rate": 92.5
+      },
+      "name_to_formula_short": {
+        "total": 200,
+        "correct": 7,
+        "accuracy": 3.5,
+        "extracted": 191,
+        "extraction_rate": 95.5
+      },
+      "pathway_to_metabolite_mcqa": {
+        "total": 200,
+        "correct": 154,
+        "accuracy": 77.0,
+        "extracted": 190,
+        "extraction_rate": 95.0
+      },
+      "reaction_enzyme_mcqa": {
+        "total": 300,
+        "correct": 292,
+        "accuracy": 97.33,
+        "extracted": 294,
+        "extraction_rate": 98.0
+      },
+      "reaction_enzyme_pair_mcqa": {
+        "total": 300,
+        "correct": 259,
+        "accuracy": 86.33,
+        "extracted": 295,
+        "extraction_rate": 98.33
+      },
+      "reaction_from_class_mcqa": {
+        "total": 100,
+        "correct": 68,
+        "accuracy": 68.0,
+        "extracted": 98,
+        "extraction_rate": 98.0
+      }
+    },
+    "Qwen3-8B [unknown]": {
+      "class_from_metabolite_mcqa": {
+        "total": 400,
+        "correct": 322,
+        "accuracy": 80.5,
+        "extracted": 400,
+        "extraction_rate": 100.0
+      },
+      "class_from_reaction_mcqa": {
+        "total": 400,
+        "correct": 341,
+        "accuracy": 85.25,
+        "extracted": 400,
+        "extraction_rate": 100.0
+      },
+      "formula_to_name_mcqa": {
+        "total": 200,
+        "correct": 58,
+        "accuracy": 29.0,
+        "extracted": 200,
+        "extraction_rate": 100.0
+      },
+      "metabolite_from_class_mcqa": {
+        "total": 100,
+        "correct": 78,
+        "accuracy": 78.0,
+        "extracted": 100,
+        "extraction_rate": 100.0
+      },
+      "metabolite_reaction_mcqa": {
+        "total": 400,
+        "correct": 280,
+        "accuracy": 70.0,
+        "extracted": 399,
+        "extraction_rate": 99.75
+      },
+      "metabolite_to_pathway_mcqa": {
+        "total": 200,
+        "correct": 159,
+        "accuracy": 79.5,
+        "extracted": 199,
+        "extraction_rate": 99.5
+      },
+      "name_to_formula_mcqa": {
+        "total": 200,
+        "correct": 84,
+        "accuracy": 42.0,
+        "extracted": 200,
+        "extraction_rate": 100.0
+      },
+      "name_to_formula_short": {
+        "total": 200,
+        "correct": 6,
+        "accuracy": 3.0,
+        "extracted": 190,
+        "extraction_rate": 95.0
+      },
+      "pathway_to_metabolite_mcqa": {
+        "total": 200,
+        "correct": 160,
+        "accuracy": 80.0,
+        "extracted": 199,
+        "extraction_rate": 99.5
+      },
+      "reaction_enzyme_mcqa": {
+        "total": 300,
+        "correct": 290,
+        "accuracy": 96.67,
+        "extracted": 299,
+        "extraction_rate": 99.67
+      },
+      "reaction_enzyme_pair_mcqa": {
+        "total": 300,
+        "correct": 280,
+        "accuracy": 93.33,
+        "extracted": 300,
+        "extraction_rate": 100.0
+      },
+      "reaction_from_class_mcqa": {
+        "total": 100,
+        "correct": 64,
+        "accuracy": 64.0,
+        "extracted": 100,
+        "extraction_rate": 100.0
+      }
+    },
+    "CPT-Llama-3.2-3B [unknown]": {
+      "class_from_metabolite_mcqa": {
+        "total": 400,
+        "correct": 310,
+        "accuracy": 77.5,
+        "extracted": 400,
+        "extraction_rate": 100.0
+      },
+      "class_from_reaction_mcqa": {
+        "total": 400,
+        "correct": 244,
+        "accuracy": 61.0,
+        "extracted": 398,
+        "extraction_rate": 99.5
+      },
+      "formula_to_name_mcqa": {
+        "total": 200,
+        "correct": 48,
+        "accuracy": 24.0,
+        "extracted": 179,
+        "extraction_rate": 89.5
+      },
+      "metabolite_from_class_mcqa": {
+        "total": 100,
+        "correct": 69,
+        "accuracy": 69.0,
+        "extracted": 96,
+        "extraction_rate": 96.0
+      },
+      "metabolite_reaction_mcqa": {
+        "total": 400,
+        "correct": 246,
+        "accuracy": 61.5,
+        "extracted": 372,
+        "extraction_rate": 93.0
+      },
+      "metabolite_to_pathway_mcqa": {
+        "total": 200,
+        "correct": 147,
+        "accuracy": 73.5,
+        "extracted": 200,
+        "extraction_rate": 100.0
+      },
+      "name_to_formula_mcqa": {
+        "total": 200,
+        "correct": 71,
+        "accuracy": 35.5,
+        "extracted": 198,
+        "extraction_rate": 99.0
+      },
+      "name_to_formula_short": {
+        "total": 200,
+        "correct": 42,
+        "accuracy": 21.0,
+        "extracted": 169,
+        "extraction_rate": 84.5
+      },
+      "pathway_to_metabolite_mcqa": {
+        "total": 200,
+        "correct": 125,
+        "accuracy": 62.5,
+        "extracted": 184,
+        "extraction_rate": 92.0
+      },
+      "reaction_enzyme_mcqa": {
+        "total": 300,
+        "correct": 273,
+        "accuracy": 91.0,
+        "extracted": 290,
+        "extraction_rate": 96.67
+      },
+      "reaction_enzyme_pair_mcqa": {
+        "total": 300,
+        "correct": 114,
+        "accuracy": 38.0,
+        "extracted": 281,
+        "extraction_rate": 93.67
+      },
+      "reaction_from_class_mcqa": {
+        "total": 100,
+        "correct": 47,
+        "accuracy": 47.0,
+        "extracted": 92,
+        "extraction_rate": 92.0
+      }
+    },
+    "CPT-Gemma-3-4B [unknown]": {
+      "class_from_metabolite_mcqa": {
+        "total": 400,
+        "correct": 312,
+        "accuracy": 78.0,
+        "extracted": 400,
+        "extraction_rate": 100.0
+      },
+      "class_from_reaction_mcqa": {
+        "total": 400,
+        "correct": 283,
+        "accuracy": 70.75,
+        "extracted": 400,
+        "extraction_rate": 100.0
+      },
+      "formula_to_name_mcqa": {
+        "total": 200,
+        "correct": 62,
+        "accuracy": 31.0,
+        "extracted": 197,
+        "extraction_rate": 98.5
+      },
+      "metabolite_from_class_mcqa": {
+        "total": 100,
+        "correct": 58,
+        "accuracy": 58.0,
+        "extracted": 98,
+        "extraction_rate": 98.0
+      },
+      "metabolite_reaction_mcqa": {
+        "total": 400,
+        "correct": 210,
+        "accuracy": 52.5,
+        "extracted": 394,
+        "extraction_rate": 98.5
+      },
+      "metabolite_to_pathway_mcqa": {
+        "total": 200,
+        "correct": 117,
+        "accuracy": 58.5,
+        "extracted": 200,
+        "extraction_rate": 100.0
+      },
+      "name_to_formula_mcqa": {
+        "total": 200,
+        "correct": 80,
+        "accuracy": 40.0,
+        "extracted": 200,
+        "extraction_rate": 100.0
+      },
+      "name_to_formula_short": {
+        "total": 200,
+        "correct": 83,
+        "accuracy": 41.5,
+        "extracted": 191,
+        "extraction_rate": 95.5
+      },
+      "pathway_to_metabolite_mcqa": {
+        "total": 200,
+        "correct": 98,
+        "accuracy": 49.0,
+        "extracted": 197,
+        "extraction_rate": 98.5
+      },
+      "reaction_enzyme_mcqa": {
+        "total": 300,
+        "correct": 285,
+        "accuracy": 95.0,
+        "extracted": 298,
+        "extraction_rate": 99.33
+      },
+      "reaction_enzyme_pair_mcqa": {
+        "total": 300,
+        "correct": 151,
+        "accuracy": 50.33,
+        "extracted": 300,
+        "extraction_rate": 100.0
+      },
+      "reaction_from_class_mcqa": {
+        "total": 100,
+        "correct": 47,
+        "accuracy": 47.0,
+        "extracted": 100,
+        "extraction_rate": 100.0
+      }
+    },
+    "CPT-Qwen3-8B [unknown]": {
+      "class_from_metabolite_mcqa": {
+        "total": 400,
+        "correct": 325,
+        "accuracy": 81.25,
+        "extracted": 398,
+        "extraction_rate": 99.5
+      },
+      "class_from_reaction_mcqa": {
+        "total": 400,
+        "correct": 335,
+        "accuracy": 83.75,
+        "extracted": 400,
+        "extraction_rate": 100.0
+      },
+      "formula_to_name_mcqa": {
+        "total": 200,
+        "correct": 64,
+        "accuracy": 32.0,
+        "extracted": 198,
+        "extraction_rate": 99.0
+      },
+      "metabolite_from_class_mcqa": {
+        "total": 100,
+        "correct": 78,
+        "accuracy": 78.0,
+        "extracted": 100,
+        "extraction_rate": 100.0
+      },
+      "metabolite_reaction_mcqa": {
+        "total": 400,
+        "correct": 272,
+        "accuracy": 68.0,
+        "extracted": 392,
+        "extraction_rate": 98.0
+      },
+      "metabolite_to_pathway_mcqa": {
+        "total": 200,
+        "correct": 165,
+        "accuracy": 82.5,
+        "extracted": 200,
+        "extraction_rate": 100.0
+      },
+      "name_to_formula_mcqa": {
+        "total": 200,
+        "correct": 84,
+        "accuracy": 42.0,
+        "extracted": 199,
+        "extraction_rate": 99.5
+      },
+      "name_to_formula_short": {
+        "total": 200,
+        "correct": 104,
+        "accuracy": 52.0,
+        "extracted": 195,
+        "extraction_rate": 97.5
+      },
+      "pathway_to_metabolite_mcqa": {
+        "total": 200,
+        "correct": 148,
+        "accuracy": 74.0,
+        "extracted": 199,
+        "extraction_rate": 99.5
+      },
+      "reaction_enzyme_mcqa": {
+        "total": 300,
+        "correct": 295,
+        "accuracy": 98.33,
+        "extracted": 299,
+        "extraction_rate": 99.67
+      },
+      "reaction_enzyme_pair_mcqa": {
+        "total": 300,
+        "correct": 279,
+        "accuracy": 93.0,
+        "extracted": 300,
+        "extraction_rate": 100.0
+      },
+      "reaction_from_class_mcqa": {
+        "total": 100,
+        "correct": 70,
+        "accuracy": 70.0,
+        "extracted": 100,
+        "extraction_rate": 100.0
+      }
+    },
+    "CPT-Qwen3-4B [unknown]": {
+      "class_from_metabolite_mcqa": {
+        "total": 400,
+        "correct": 332,
+        "accuracy": 83.0,
+        "extracted": 391,
+        "extraction_rate": 97.75
+      },
+      "class_from_reaction_mcqa": {
+        "total": 400,
+        "correct": 308,
+        "accuracy": 77.0,
+        "extracted": 387,
+        "extraction_rate": 96.75
+      },
+      "formula_to_name_mcqa": {
+        "total": 200,
+        "correct": 60,
+        "accuracy": 30.0,
+        "extracted": 187,
+        "extraction_rate": 93.5
+      },
+      "metabolite_from_class_mcqa": {
+        "total": 100,
+        "correct": 79,
+        "accuracy": 79.0,
+        "extracted": 99,
+        "extraction_rate": 99.0
+      },
+      "metabolite_reaction_mcqa": {
+        "total": 400,
+        "correct": 290,
+        "accuracy": 72.5,
+        "extracted": 384,
+        "extraction_rate": 96.0
+      },
+      "metabolite_to_pathway_mcqa": {
+        "total": 200,
+        "correct": 154,
+        "accuracy": 77.0,
+        "extracted": 191,
+        "extraction_rate": 95.5
+      },
+      "name_to_formula_mcqa": {
+        "total": 200,
+        "correct": 102,
+        "accuracy": 51.0,
+        "extracted": 200,
+        "extraction_rate": 100.0
+      },
+      "name_to_formula_short": {
+        "total": 200,
+        "correct": 69,
+        "accuracy": 34.5,
+        "extracted": 196,
+        "extraction_rate": 98.0
+      },
+      "pathway_to_metabolite_mcqa": {
+        "total": 200,
+        "correct": 149,
+        "accuracy": 74.5,
+        "extracted": 190,
+        "extraction_rate": 95.0
+      },
+      "reaction_enzyme_mcqa": {
+        "total": 300,
+        "correct": 293,
+        "accuracy": 97.67,
+        "extracted": 296,
+        "extraction_rate": 98.67
+      },
+      "reaction_enzyme_pair_mcqa": {
+        "total": 300,
+        "correct": 286,
+        "accuracy": 95.33,
+        "extracted": 300,
+        "extraction_rate": 100.0
+      },
+      "reaction_from_class_mcqa": {
+        "total": 100,
+        "correct": 60,
+        "accuracy": 60.0,
+        "extracted": 100,
+        "extraction_rate": 100.0
+      }
+    },
+    "MetaboLLM-Llama-3.2-3B [unknown]": {
+      "class_from_metabolite_mcqa": {
+        "total": 400,
+        "correct": 335,
+        "accuracy": 83.75,
+        "extracted": 400,
+        "extraction_rate": 100.0
+      },
+      "class_from_reaction_mcqa": {
+        "total": 400,
+        "correct": 323,
+        "accuracy": 80.75,
+        "extracted": 400,
+        "extraction_rate": 100.0
+      },
+      "formula_to_name_mcqa": {
+        "total": 200,
+        "correct": 63,
+        "accuracy": 31.5,
+        "extracted": 195,
+        "extraction_rate": 97.5
+      },
+      "metabolite_from_class_mcqa": {
+        "total": 100,
+        "correct": 76,
+        "accuracy": 76.0,
+        "extracted": 100,
+        "extraction_rate": 100.0
+      },
+      "metabolite_reaction_mcqa": {
+        "total": 400,
+        "correct": 336,
+        "accuracy": 84.0,
+        "extracted": 395,
+        "extraction_rate": 98.75
+      },
+      "metabolite_to_pathway_mcqa": {
+        "total": 200,
+        "correct": 188,
+        "accuracy": 94.0,
+        "extracted": 200,
+        "extraction_rate": 100.0
+      },
+      "name_to_formula_mcqa": {
+        "total": 200,
+        "correct": 82,
+        "accuracy": 41.0,
+        "extracted": 200,
+        "extraction_rate": 100.0
+      },
+      "name_to_formula_short": {
+        "total": 200,
+        "correct": 75,
+        "accuracy": 37.5,
+        "extracted": 196,
+        "extraction_rate": 98.0
+      },
+      "pathway_to_metabolite_mcqa": {
+        "total": 200,
+        "correct": 162,
+        "accuracy": 81.0,
+        "extracted": 196,
+        "extraction_rate": 98.0
+      },
+      "reaction_enzyme_mcqa": {
+        "total": 300,
+        "correct": 288,
+        "accuracy": 96.0,
+        "extracted": 297,
+        "extraction_rate": 99.0
+      },
+      "reaction_enzyme_pair_mcqa": {
+        "total": 300,
+        "correct": 236,
+        "accuracy": 78.67,
+        "extracted": 297,
+        "extraction_rate": 99.0
+      },
+      "reaction_from_class_mcqa": {
+        "total": 100,
+        "correct": 56,
+        "accuracy": 56.0,
+        "extracted": 99,
+        "extraction_rate": 99.0
+      }
+    },
+    "MetaboLLM-Gemma-3-4B [unknown]": {
+      "class_from_metabolite_mcqa": {
+        "total": 400,
+        "correct": 344,
+        "accuracy": 86.0,
+        "extracted": 400,
+        "extraction_rate": 100.0
+      },
+      "class_from_reaction_mcqa": {
+        "total": 400,
+        "correct": 338,
+        "accuracy": 84.5,
+        "extracted": 400,
+        "extraction_rate": 100.0
+      },
+      "formula_to_name_mcqa": {
+        "total": 200,
+        "correct": 72,
+        "accuracy": 36.0,
+        "extracted": 200,
+        "extraction_rate": 100.0
+      },
+      "metabolite_from_class_mcqa": {
+        "total": 100,
+        "correct": 80,
+        "accuracy": 80.0,
+        "extracted": 100,
+        "extraction_rate": 100.0
+      },
+      "metabolite_reaction_mcqa": {
+        "total": 400,
+        "correct": 364,
+        "accuracy": 91.0,
+        "extracted": 399,
+        "extraction_rate": 99.75
+      },
+      "metabolite_to_pathway_mcqa": {
+        "total": 200,
+        "correct": 185,
+        "accuracy": 92.5,
+        "extracted": 200,
+        "extraction_rate": 100.0
+      },
+      "name_to_formula_mcqa": {
+        "total": 200,
+        "correct": 85,
+        "accuracy": 42.5,
+        "extracted": 200,
+        "extraction_rate": 100.0
+      },
+      "name_to_formula_short": {
+        "total": 200,
+        "correct": 82,
+        "accuracy": 41.0,
+        "extracted": 196,
+        "extraction_rate": 98.0
+      },
+      "pathway_to_metabolite_mcqa": {
+        "total": 200,
+        "correct": 177,
+        "accuracy": 88.5,
+        "extracted": 200,
+        "extraction_rate": 100.0
+      },
+      "reaction_enzyme_mcqa": {
+        "total": 300,
+        "correct": 293,
+        "accuracy": 97.67,
+        "extracted": 300,
+        "extraction_rate": 100.0
+      },
+      "reaction_enzyme_pair_mcqa": {
+        "total": 300,
+        "correct": 284,
+        "accuracy": 94.67,
+        "extracted": 300,
+        "extraction_rate": 100.0
+      },
+      "reaction_from_class_mcqa": {
+        "total": 100,
+        "correct": 69,
+        "accuracy": 69.0,
+        "extracted": 100,
+        "extraction_rate": 100.0
+      }
+    },
+    "MetaboLLM-Qwen3-8B [unknown]": {
+      "class_from_metabolite_mcqa": {
+        "total": 400,
+        "correct": 342,
+        "accuracy": 85.5,
+        "extracted": 396,
+        "extraction_rate": 99.0
+      },
+      "class_from_reaction_mcqa": {
+        "total": 400,
+        "correct": 347,
+        "accuracy": 86.75,
+        "extracted": 399,
+        "extraction_rate": 99.75
+      },
+      "formula_to_name_mcqa": {
+        "total": 200,
+        "correct": 67,
+        "accuracy": 33.5,
+        "extracted": 189,
+        "extraction_rate": 94.5
+      },
+      "metabolite_from_class_mcqa": {
+        "total": 100,
+        "correct": 80,
+        "accuracy": 80.0,
+        "extracted": 99,
+        "extraction_rate": 99.0
+      },
+      "metabolite_reaction_mcqa": {
+        "total": 400,
+        "correct": 333,
+        "accuracy": 83.25,
+        "extracted": 382,
+        "extraction_rate": 95.5
+      },
+      "metabolite_to_pathway_mcqa": {
+        "total": 200,
+        "correct": 188,
+        "accuracy": 94.0,
+        "extracted": 198,
+        "extraction_rate": 99.0
+      },
+      "name_to_formula_mcqa": {
+        "total": 200,
+        "correct": 103,
+        "accuracy": 51.5,
+        "extracted": 198,
+        "extraction_rate": 99.0
+      },
+      "name_to_formula_short": {
+        "total": 200,
+        "correct": 91,
+        "accuracy": 45.5,
+        "extracted": 197,
+        "extraction_rate": 98.5
+      },
+      "pathway_to_metabolite_mcqa": {
+        "total": 200,
+        "correct": 168,
+        "accuracy": 84.0,
+        "extracted": 193,
+        "extraction_rate": 96.5
+      },
+      "reaction_enzyme_mcqa": {
+        "total": 300,
+        "correct": 293,
+        "accuracy": 97.67,
+        "extracted": 295,
+        "extraction_rate": 98.33
+      },
+      "reaction_enzyme_pair_mcqa": {
+        "total": 300,
+        "correct": 289,
+        "accuracy": 96.33,
+        "extracted": 300,
+        "extraction_rate": 100.0
+      },
+      "reaction_from_class_mcqa": {
+        "total": 100,
+        "correct": 73,
+        "accuracy": 73.0,
+        "extracted": 99,
+        "extraction_rate": 99.0
+      }
+    },
+    "MetaboLLM-Qwen3-4B [unknown]": {
+      "class_from_metabolite_mcqa": {
+        "total": 400,
+        "correct": 362,
+        "accuracy": 90.5,
+        "extracted": 399,
+        "extraction_rate": 99.75
+      },
+      "class_from_reaction_mcqa": {
+        "total": 400,
+        "correct": 356,
+        "accuracy": 89.0,
+        "extracted": 396,
+        "extraction_rate": 99.0
+      },
+      "formula_to_name_mcqa": {
+        "total": 200,
+        "correct": 82,
+        "accuracy": 41.0,
+        "extracted": 190,
+        "extraction_rate": 95.0
+      },
+      "metabolite_from_class_mcqa": {
+        "total": 100,
+        "correct": 77,
+        "accuracy": 77.0,
+        "extracted": 98,
+        "extraction_rate": 98.0
+      },
+      "metabolite_reaction_mcqa": {
+        "total": 400,
+        "correct": 360,
+        "accuracy": 90.0,
+        "extracted": 388,
+        "extraction_rate": 97.0
+      },
+      "metabolite_to_pathway_mcqa": {
+        "total": 200,
+        "correct": 192,
+        "accuracy": 96.0,
+        "extracted": 199,
+        "extraction_rate": 99.5
+      },
+      "name_to_formula_mcqa": {
+        "total": 200,
+        "correct": 106,
+        "accuracy": 53.0,
+        "extracted": 200,
+        "extraction_rate": 100.0
+      },
+      "name_to_formula_short": {
+        "total": 200,
+        "correct": 109,
+        "accuracy": 54.5,
+        "extracted": 197,
+        "extraction_rate": 98.5
+      },
+      "pathway_to_metabolite_mcqa": {
+        "total": 200,
+        "correct": 175,
+        "accuracy": 87.5,
+        "extracted": 194,
+        "extraction_rate": 97.0
+      },
+      "reaction_enzyme_mcqa": {
+        "total": 300,
+        "correct": 295,
+        "accuracy": 98.33,
+        "extracted": 298,
+        "extraction_rate": 99.33
+      },
+      "reaction_enzyme_pair_mcqa": {
+        "total": 300,
+        "correct": 291,
+        "accuracy": 97.0,
+        "extracted": 300,
+        "extraction_rate": 100.0
+      },
+      "reaction_from_class_mcqa": {
+        "total": 100,
+        "correct": 75,
+        "accuracy": 75.0,
+        "extracted": 99,
+        "extraction_rate": 99.0
+      }
+    }
+  },
+  "skipped_models": []
+}

@@ -1,0 +1,78 @@
+# Evaluation model matrix. One row per SLURM array index, per track.
+#
+# Columns (TAB-separated):
+#   track        main | rag | metabench
+#   arm          base | cpt | instruct
+#   family       short model family label
+#   model_id     HuggingFace base model id
+#   adapter      HuggingFace repo id, local path, or "-" for the base model.
+#                $CKPT_ROOT is expanded by env.sh.
+#   qdrant_slot  Qdrant storage slot (rag track only), or "-"
+#
+# Array index = 0-based position among rows of the SAME track.
+#   sbatch scripts/llm/eval/gen_main.sh              # all rows of that track
+#   sbatch --array=8 scripts/llm/eval/gen_main.sh    # only row 8 (qwen3-4b base)
+#
+# The instruct arm points at the released adapters on the Hub (MetaboLLM/*),
+# which are public and ungated -- no token needed for them, though the gated
+# base models (gemma, Llama) still need HF_TOKEN. MODEL_DIR is basename(adapter),
+# so "MetaboLLM/MetaboLLM-Qwen3-4B" yields the result-dir name that
+# src/llm/evaluation/utils.py:MODEL_ORDER expects.
+#
+# Qdrant slots must not overlap between concurrently running tracks: rag owns
+# 1-15 and ablation owns 16-23 (see ablation.tsv).
+#
+#track	arm	family	model_id	adapter	qdrant_slot
+main	base	medgemma-4b	google/medgemma-1.5-4b-it	-	-
+main	base	finemedlm	hongzhouyu/FineMedLM-o1	-	-
+main	base	ii-medical-8b	Intelligent-Internet/II-Medical-8B-1706	-	-
+main	base	aloe-7b	HPAI-BSC/Qwen2.5-Aloe-Beta-7B	-	-
+main	base	meditron3-7b	OpenMeditron/Meditron3-Qwen2.5-7B	-	-
+main	base	llama-3b	meta-llama/Llama-3.2-3B-Instruct	-	-
+main	base	gemma-4b	google/gemma-3-4b-it	-	-
+main	base	qwen3-4b	Qwen/Qwen3-4B-Instruct-2507	-	-
+main	base	qwen3-8b	Qwen/Qwen3-8B	-	-
+main	cpt	llama-3b	meta-llama/Llama-3.2-3B-Instruct	$CKPT_ROOT/cpt/cpt__meta-llama_Llama-3.2-3B-Instruct__20260217-235731	-
+main	cpt	gemma-4b	google/gemma-3-4b-it	$CKPT_ROOT/cpt/cpt__google_gemma-3-4b-it__20260217-090203	-
+main	cpt	qwen3-8b	Qwen/Qwen3-8B	$CKPT_ROOT/cpt/cpt__Qwen_Qwen3-8B__20260216-213505	-
+main	cpt	qwen3-4b	Qwen/Qwen3-4B-Instruct-2507	$CKPT_ROOT/cpt/cpt__Qwen_Qwen3-4B-Instruct-2507__20260203-124525	-
+main	instruct	llama-3b	meta-llama/Llama-3.2-3B-Instruct	MetaboLLM/MetaboLLM-Llama-3.2-3B	-
+main	instruct	gemma-4b	google/gemma-3-4b-it	MetaboLLM/MetaboLLM-Gemma-3-4B	-
+main	instruct	qwen3-8b	Qwen/Qwen3-8B	MetaboLLM/MetaboLLM-Qwen3-8B	-
+main	instruct	qwen3-4b	Qwen/Qwen3-4B-Instruct-2507	MetaboLLM/MetaboLLM-Qwen3-4B	-
+#
+# metabench: same 17 arms, scored on data/llm/metabench instead of the task suite
+metabench	base	medgemma-4b	google/medgemma-1.5-4b-it	-	-
+metabench	base	finemedlm	hongzhouyu/FineMedLM-o1	-	-
+metabench	base	ii-medical-8b	Intelligent-Internet/II-Medical-8B-1706	-	-
+metabench	base	aloe-7b	HPAI-BSC/Qwen2.5-Aloe-Beta-7B	-	-
+metabench	base	meditron3-7b	OpenMeditron/Meditron3-Qwen2.5-7B	-	-
+metabench	base	llama-3b	meta-llama/Llama-3.2-3B-Instruct	-	-
+metabench	base	gemma-4b	google/gemma-3-4b-it	-	-
+metabench	base	qwen3-4b	Qwen/Qwen3-4B-Instruct-2507	-	-
+metabench	base	qwen3-8b	Qwen/Qwen3-8B	-	-
+metabench	cpt	llama-3b	meta-llama/Llama-3.2-3B-Instruct	$CKPT_ROOT/cpt/cpt__meta-llama_Llama-3.2-3B-Instruct__20260217-235731	-
+metabench	cpt	gemma-4b	google/gemma-3-4b-it	$CKPT_ROOT/cpt/cpt__google_gemma-3-4b-it__20260217-090203	-
+metabench	cpt	qwen3-8b	Qwen/Qwen3-8B	$CKPT_ROOT/cpt/cpt__Qwen_Qwen3-8B__20260216-213505	-
+metabench	cpt	qwen3-4b	Qwen/Qwen3-4B-Instruct-2507	$CKPT_ROOT/cpt/cpt__Qwen_Qwen3-4B-Instruct-2507__20260203-124525	-
+metabench	instruct	llama-3b	meta-llama/Llama-3.2-3B-Instruct	MetaboLLM/MetaboLLM-Llama-3.2-3B	-
+metabench	instruct	gemma-4b	google/gemma-3-4b-it	MetaboLLM/MetaboLLM-Gemma-3-4B	-
+metabench	instruct	qwen3-8b	Qwen/Qwen3-8B	MetaboLLM/MetaboLLM-Qwen3-8B	-
+metabench	instruct	qwen3-4b	Qwen/Qwen3-4B-Instruct-2507	MetaboLLM/MetaboLLM-Qwen3-4B	-
+#
+# rag: 15 rows. qwen3-4b has no base/instruct arm here (never run in the original).
+rag	base	aloe-7b	HPAI-BSC/Qwen2.5-Aloe-Beta-7B	-	1
+rag	base	finemedlm	hongzhouyu/FineMedLM-o1	-	2
+rag	base	gemma-4b	google/gemma-3-4b-it	-	3
+rag	base	ii-medical-8b	Intelligent-Internet/II-Medical-8B-1706	-	4
+rag	base	llama-3b	meta-llama/Llama-3.2-3B-Instruct	-	5
+rag	base	medgemma-4b	google/medgemma-1.5-4b-it	-	6
+rag	base	meditron3-7b	OpenMeditron/Meditron3-Qwen2.5-7B	-	7
+rag	base	qwen3-8b	Qwen/Qwen3-8B	-	8
+rag	instruct	gemma-4b	google/gemma-3-4b-it	MetaboLLM/MetaboLLM-Gemma-3-4B	9
+rag	instruct	llama-3b	meta-llama/Llama-3.2-3B-Instruct	MetaboLLM/MetaboLLM-Llama-3.2-3B	10
+rag	instruct	qwen3-8b	Qwen/Qwen3-8B	MetaboLLM/MetaboLLM-Qwen3-8B	11
+rag	cpt	gemma-4b	google/gemma-3-4b-it	$CKPT_ROOT/cpt/cpt__google_gemma-3-4b-it__20260217-090203	12
+rag	cpt	llama-3b	meta-llama/Llama-3.2-3B-Instruct	$CKPT_ROOT/cpt/cpt__meta-llama_Llama-3.2-3B-Instruct__20260217-235731	13
+rag	cpt	qwen3-4b	Qwen/Qwen3-4B-Instruct-2507	$CKPT_ROOT/cpt/cpt__Qwen_Qwen3-4B-Instruct-2507__20260203-124525	14
+rag	cpt	qwen3-8b	Qwen/Qwen3-8B	$CKPT_ROOT/cpt/cpt__Qwen_Qwen3-8B__20260216-213505	15

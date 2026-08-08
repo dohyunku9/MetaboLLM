@@ -1,0 +1,44 @@
+{
+  "generated_at": "2026-07-25T07:07:31.056376",
+  "model_dir": "base__HPAI-BSC_Qwen2.5-Aloe-Beta-7B",
+  "variant": "unknown",
+  "mode": "all",
+  "is_complete": true,
+  "expected_tasks": [
+    "metakg_mcqa",
+    "pathbank_qa"
+  ],
+  "found_tasks": [
+    "metakg_mcqa",
+    "pathbank_qa"
+  ],
+  "missing_tasks": [],
+  "mcqa_short": {
+    "metakg_mcqa": {
+      "total": 2499,
+      "correct": 1210,
+      "accuracy": 48.42,
+      "extracted": 2490,
+      "extraction_rate": 99.64
+    }
+  },
+  "long": {
+    "pathbank_qa": {
+      "total": 1264,
+      "bertscore_precision": 82.48,
+      "bertscore_recall": 84.61,
+      "bertscore_f1": 83.52,
+      "rouge1_precision": 22.16,
+      "rouge1_recall": 54.17,
+      "rouge1_f1": 28.77,
+      "rouge2_precision": 5.68,
+      "rouge2_recall": 14.84,
+      "rouge2_f1": 7.51,
+      "rougeL_precision": 11.65,
+      "rougeL_recall": 30.74,
+      "rougeL_f1": 15.46,
+      "bleu1": 20.24,
+      "bleu2": 10.04
+    }
+  }
+}

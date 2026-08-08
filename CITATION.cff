@@ -1,0 +1,45 @@
+cff-version: 1.2.0
+message: If you use this software, please cite the accompanying preprint.
+title: >-
+  MetaboLLM: a metabolomics-specialized large language model for biochemical
+  knowledge integration and predictive metabolite graph construction
+type: software
+license: MIT
+repository-code: https://github.com/MetaboLLM/MetaboLLM
+url: https://huggingface.co/MetaboLLM
+authors:
+  - family-names: Ku
+    given-names: Dohyun
+    affiliation: >-
+      H. Milton Stewart School of Industrial and Systems Engineering,
+      Georgia Institute of Technology
+  - family-names: Kwak
+    given-names: Min Gu
+    affiliation: Capital One
+  - family-names: Pasquel
+    given-names: Francisco J.
+    affiliation: >-
+      Division of Endocrinology, Department of Medicine,
+      Emory University School of Medicine
+  - family-names: Li
+    given-names: Jing
+    affiliation: >-
+      H. Milton Stewart School of Industrial and Systems Engineering,
+      Georgia Institute of Technology
+preferred-citation:
+  type: article
+  title: >-
+    MetaboLLM: a metabolomics-specialized large language model for biochemical
+    knowledge integration and predictive metabolite graph construction
+  year: 2026
+  journal: arXiv preprint
+  url: https://arxiv.org/abs/2608.06253
+  authors:
+    - family-names: Ku
+      given-names: Dohyun
+    - family-names: Kwak
+      given-names: Min Gu
+    - family-names: Pasquel
+      given-names: Francisco J.
+    - family-names: Li
+      given-names: Jing

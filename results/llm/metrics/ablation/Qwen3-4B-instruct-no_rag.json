@@ -1,0 +1,50 @@
+{
+  "generated_at": "2026-06-24T12:15:42.511069",
+  "model_dir": "Qwen3-4B-instruct-no_rag",
+  "variant": "unknown",
+  "mode": "all",
+  "is_complete": true,
+  "expected_tasks": [],
+  "found_tasks": [
+    "description_no_rag",
+    "description_rag"
+  ],
+  "missing_tasks": [],
+  "mcqa_short": {},
+  "long": {
+    "description_no_rag": {
+      "total": 100,
+      "bertscore_precision": 88.36,
+      "bertscore_recall": 87.77,
+      "bertscore_f1": 88.06,
+      "rouge1_precision": 62.39,
+      "rouge1_recall": 58.17,
+      "rouge1_f1": 60.12,
+      "rouge2_precision": 23.5,
+      "rouge2_recall": 21.8,
+      "rouge2_f1": 22.59,
+      "rougeL_precision": 30.09,
+      "rougeL_recall": 27.97,
+      "rougeL_f1": 28.96,
+      "bleu1": 54.33,
+      "bleu2": 32.16
+    },
+    "description_rag": {
+      "total": 100,
+      "bertscore_precision": 86.32,
+      "bertscore_recall": 85.74,
+      "bertscore_f1": 86.03,
+      "rouge1_precision": 53.2,
+      "rouge1_recall": 50.38,
+      "rouge1_f1": 51.69,
+      "rouge2_precision": 14.6,
+      "rouge2_recall": 13.75,
+      "rouge2_f1": 14.14,
+      "rougeL_precision": 22.62,
+      "rougeL_recall": 21.41,
+      "rougeL_f1": 21.98,
+      "bleu1": 48.17,
+      "bleu2": 24.82
+    }
+  }
+}

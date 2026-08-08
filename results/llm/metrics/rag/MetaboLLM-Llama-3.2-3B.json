@@ -1,0 +1,50 @@
+{
+  "generated_at": "2026-07-31T15:52:53.304159",
+  "model_dir": "instruct__meta-llama_Llama-3.2-3B-Instruct__20260218-135027",
+  "variant": "unknown",
+  "mode": "all",
+  "is_complete": true,
+  "expected_tasks": [],
+  "found_tasks": [
+    "description_no_rag",
+    "description_rag"
+  ],
+  "missing_tasks": [],
+  "mcqa_short": {},
+  "long": {
+    "description_no_rag": {
+      "total": 100,
+      "bertscore_precision": 88.1,
+      "bertscore_recall": 87.2,
+      "bertscore_f1": 87.65,
+      "rouge1_precision": 59.27,
+      "rouge1_recall": 56.39,
+      "rouge1_f1": 57.73,
+      "rouge2_precision": 21.67,
+      "rouge2_recall": 20.53,
+      "rouge2_f1": 21.06,
+      "rougeL_precision": 28.72,
+      "rougeL_recall": 27.24,
+      "rougeL_f1": 27.93,
+      "bleu1": 52.73,
+      "bleu2": 30.58
+    },
+    "description_rag": {
+      "total": 100,
+      "bertscore_precision": 87.63,
+      "bertscore_recall": 86.63,
+      "bertscore_f1": 87.13,
+      "rouge1_precision": 57.26,
+      "rouge1_recall": 54.43,
+      "rouge1_f1": 55.73,
+      "rouge2_precision": 17.17,
+      "rouge2_recall": 16.27,
+      "rouge2_f1": 16.68,
+      "rougeL_precision": 24.52,
+      "rougeL_recall": 23.33,
+      "rougeL_f1": 23.88,
+      "bleu1": 50.29,
+      "bleu2": 26.63
+    }
+  }
+}

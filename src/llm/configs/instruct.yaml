@@ -1,0 +1,83 @@
+# Instruction Tuning Configuration
+# =================================
+# Trains on instruction data only (chat format with masked NTP)
+# Paths (HF_CACHE, INSTRUCT_DATA_DIR, etc.) are loaded from .env
+
+# Model
+model_id: Qwen/Qwen3-4B-Instruct-2507
+
+
+# Checkpoint loading
+init_from: null      # CPT checkpoint to initialize LoRA from
+
+# Sampling configuration
+# - description tasks: pre-split files, used as-is (not in task_sampling)
+# - other tasks: sample train_count, test = train * test_train_ratio
+
+# Task-specific train counts (test = train * test_train_ratio)
+# Note: structure_rich/structure_poor_metabolite_description are pre-split, not listed here
+task_sampling:
+  # knowledge (short answer) - 1000 each
+  formula_mcqa: 1000
+  formula_short: 1000
+  name_mcqa: 1000
+  name_short: 1000
+  # understanding (long form) - 2000 each
+  compound_description: 2000
+  pathway_description: 2000
+
+# Test/train ratio for sampled tasks (10:1)
+test_train_ratio: 0.1
+
+# Random seed for reproducibility
+seed: 42
+
+# Training hyperparameters
+learning_rate: 2e-5
+epochs: 3
+batch_size: 1
+grad_accum: 16  # effective batch = 1 * 16 = 16 (same as before)
+max_seq_length: 8192  # P99.9 = 7564, covers nearly all samples
+warmup_ratio: 0.05
+save_steps: 300
+logging_steps: 50
+gradient_checkpointing: true
+
+# QLoRA (4-bit quantization)
+# - Reduces model memory ~4x (bf16 → 4bit)
+# - Requires bitsandbytes library
+# - Note: If using init_from with bf16-trained LoRA, quality may be affected
+use_qlora: false
+
+# DataLoader settings (adjust based on server CPU/RAM)
+# - num_workers: 0 = main process only (safest), 2-4 = parallel loading
+# - pin_memory: faster GPU transfer but uses more CPU RAM
+# - preprocessing_num_proc: parallel tokenization (1 = single process)
+dataloader_num_workers: 4
+dataloader_pin_memory: true
+preprocessing_num_proc: 4
+
+# torch.compile (GPU optimization, no CPU dependency)
+# - Compiles model into optimized CUDA kernels
+# - First few iterations slower (compilation), then faster
+# - Set to false if encountering errors
+torch_compile: false
+
+# Attention implementation
+# - flash_attention_2: Faster, requires flash-attn package and Ampere+ GPU (A100, H100)
+# - sdpa: PyTorch native scaled dot product attention (default fallback)
+# - eager: Standard attention (slowest)
+attn_implementation: flash_attention_2
+
+# LoRA configuration
+lora_r: 32
+lora_alpha: 64
+lora_dropout: 0.0
+lora_target_modules:
+  - q_proj
+  - k_proj
+  - v_proj
+  - o_proj
+  - up_proj
+  - down_proj
+  - gate_proj

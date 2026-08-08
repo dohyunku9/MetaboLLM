@@ -1,0 +1,50 @@
+{
+  "generated_at": "2026-07-31T15:51:10.045374",
+  "model_dir": "cpt__google_gemma-3-4b-it__20260217-090203",
+  "variant": "unknown",
+  "mode": "all",
+  "is_complete": true,
+  "expected_tasks": [],
+  "found_tasks": [
+    "description_no_rag",
+    "description_rag"
+  ],
+  "missing_tasks": [],
+  "mcqa_short": {},
+  "long": {
+    "description_no_rag": {
+      "total": 100,
+      "bertscore_precision": 83.79,
+      "bertscore_recall": 82.23,
+      "bertscore_f1": 83.0,
+      "rouge1_precision": 34.82,
+      "rouge1_recall": 36.36,
+      "rouge1_f1": 35.51,
+      "rouge2_precision": 8.98,
+      "rouge2_recall": 9.33,
+      "rouge2_f1": 9.14,
+      "rougeL_precision": 17.07,
+      "rougeL_recall": 17.79,
+      "rougeL_f1": 17.39,
+      "bleu1": 34.8,
+      "bleu2": 15.95
+    },
+    "description_rag": {
+      "total": 100,
+      "bertscore_precision": 84.0,
+      "bertscore_recall": 82.47,
+      "bertscore_f1": 83.22,
+      "rouge1_precision": 36.02,
+      "rouge1_recall": 36.8,
+      "rouge1_f1": 36.29,
+      "rouge2_precision": 8.33,
+      "rouge2_recall": 8.43,
+      "rouge2_f1": 8.35,
+      "rougeL_precision": 17.15,
+      "rougeL_recall": 17.45,
+      "rougeL_f1": 17.24,
+      "bleu1": 33.22,
+      "bleu2": 14.31
+    }
+  }
+}

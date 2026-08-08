@@ -1,0 +1,44 @@
+{
+  "generated_at": "2026-07-25T07:21:02.197977",
+  "model_dir": "cpt__Qwen_Qwen3-8B__20260216-213505",
+  "variant": "unknown",
+  "mode": "all",
+  "is_complete": true,
+  "expected_tasks": [
+    "metakg_mcqa",
+    "pathbank_qa"
+  ],
+  "found_tasks": [
+    "metakg_mcqa",
+    "pathbank_qa"
+  ],
+  "missing_tasks": [],
+  "mcqa_short": {
+    "metakg_mcqa": {
+      "total": 2499,
+      "correct": 1300,
+      "accuracy": 52.02,
+      "extracted": 2499,
+      "extraction_rate": 100.0
+    }
+  },
+  "long": {
+    "pathbank_qa": {
+      "total": 1264,
+      "bertscore_precision": 80.34,
+      "bertscore_recall": 83.98,
+      "bertscore_f1": 82.1,
+      "rouge1_precision": 20.65,
+      "rouge1_recall": 55.61,
+      "rouge1_f1": 27.52,
+      "rouge2_precision": 6.11,
+      "rouge2_recall": 17.8,
+      "rouge2_f1": 8.35,
+      "rougeL_precision": 11.6,
+      "rougeL_recall": 33.99,
+      "rougeL_f1": 15.87,
+      "bleu1": 14.38,
+      "bleu2": 7.15
+    }
+  }
+}

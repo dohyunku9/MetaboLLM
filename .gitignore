@@ -1,0 +1,34 @@
+# Restricted-access clinical data (CABG cohort).
+# Available from the authors subject to institutional approval; see README.
+data/dataset/case1/covariate.parquet
+data/dataset/case1/metabolite_df.parquet
+data/graphs/case1/*/node_input.pt
+data/graphs/case1/*/covariates.pt
+data/graphs/case1/*/outcome.pt
+data/graphs/case1/*/patient_ids.npy
+
+# Knowledge base and corpora, published on the Hub and fetched by
+# src/llm/data/fetch_data.py
+data/metabolite_db/
+data/llm/cpt/
+data/llm/instruct/
+
+# Raw model generations; the scored metrics and summaries are kept
+results/llm/responses/
+
+# Per-seed explainer output; the cross-seed aggregates are kept
+results/gin/explain/case*/seed_*/
+
+# Training outputs
+results/*/*/models/
+
+# Runtime
+logs/
+*.out
+*.err
+*.lock
+__pycache__/
+*.pyc
+
+# Local environment
+.env

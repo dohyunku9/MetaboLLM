@@ -1,0 +1,50 @@
+{
+  "generated_at": "2026-07-31T15:49:25.525413",
+  "model_dir": "base__hongzhouyu_FineMedLM-o1",
+  "variant": "unknown",
+  "mode": "all",
+  "is_complete": true,
+  "expected_tasks": [],
+  "found_tasks": [
+    "description_no_rag",
+    "description_rag"
+  ],
+  "missing_tasks": [],
+  "mcqa_short": {},
+  "long": {
+    "description_no_rag": {
+      "total": 100,
+      "bertscore_precision": 84.95,
+      "bertscore_recall": 82.99,
+      "bertscore_f1": 83.96,
+      "rouge1_precision": 41.97,
+      "rouge1_recall": 43.28,
+      "rouge1_f1": 42.54,
+      "rouge2_precision": 11.06,
+      "rouge2_recall": 11.37,
+      "rouge2_f1": 11.19,
+      "rougeL_precision": 18.57,
+      "rougeL_recall": 19.15,
+      "rougeL_f1": 18.82,
+      "bleu1": 38.58,
+      "bleu2": 18.23
+    },
+    "description_rag": {
+      "total": 100,
+      "bertscore_precision": 85.0,
+      "bertscore_recall": 83.22,
+      "bertscore_f1": 84.1,
+      "rouge1_precision": 44.61,
+      "rouge1_recall": 43.89,
+      "rouge1_f1": 44.13,
+      "rouge2_precision": 10.79,
+      "rouge2_recall": 10.51,
+      "rouge2_f1": 10.62,
+      "rougeL_precision": 18.73,
+      "rougeL_recall": 18.4,
+      "rougeL_f1": 18.51,
+      "bleu1": 38.21,
+      "bleu2": 17.47
+    }
+  }
+}

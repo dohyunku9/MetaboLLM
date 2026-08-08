@@ -1,0 +1,23 @@
+{
+  "case_version": "case1",
+  "graph_type": "correlation",
+  "method": "correlation",
+  "num_edges_undirected": 400,
+  "num_edges_bidirectional": 800,
+  "num_nodes": 1100,
+  "num_patients": 61,
+  "random_state": 42,
+  "node_input_features": [
+    "V1",
+    "V2"
+  ],
+  "covariate_columns": [
+    "age",
+    "sex",
+    "bmi",
+    "steroid",
+    "dulaglutide",
+    "surgery",
+    "vasopressors"
+  ]
+}

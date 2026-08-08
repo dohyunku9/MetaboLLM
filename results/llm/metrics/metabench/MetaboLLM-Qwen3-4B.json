@@ -1,0 +1,44 @@
+{
+  "generated_at": "2026-07-25T07:28:12.167612",
+  "model_dir": "qwen3-instruct-20260211-185854-lr2e-5-qwen3-cpt-20260203-124525",
+  "variant": "unknown",
+  "mode": "all",
+  "is_complete": true,
+  "expected_tasks": [
+    "metakg_mcqa",
+    "pathbank_qa"
+  ],
+  "found_tasks": [
+    "metakg_mcqa",
+    "pathbank_qa"
+  ],
+  "missing_tasks": [],
+  "mcqa_short": {
+    "metakg_mcqa": {
+      "total": 2499,
+      "correct": 1304,
+      "accuracy": 52.18,
+      "extracted": 2499,
+      "extraction_rate": 100.0
+    }
+  },
+  "long": {
+    "pathbank_qa": {
+      "total": 1264,
+      "bertscore_precision": 86.07,
+      "bertscore_recall": 84.4,
+      "bertscore_f1": 85.19,
+      "rouge1_precision": 43.91,
+      "rouge1_recall": 36.02,
+      "rouge1_f1": 35.67,
+      "rouge2_precision": 18.34,
+      "rouge2_recall": 15.72,
+      "rouge2_f1": 15.71,
+      "rougeL_precision": 31.07,
+      "rougeL_recall": 26.47,
+      "rougeL_f1": 25.83,
+      "bleu1": 27.67,
+      "bleu2": 17.61
+    }
+  }
+}

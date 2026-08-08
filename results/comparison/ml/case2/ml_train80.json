@@ -1,0 +1,653 @@
+{
+  "n250_s0.1_pls3_cov": {
+    "params": {
+      "n_select": 250,
+      "step": 0.1,
+      "n_components": 3,
+      "use_covariates": true,
+      "case": 2
+    },
+    "seeds": {
+      "seed_0": {
+        "LR (No Penalty)": {
+          "val_auc": 0.7574,
+          "val_accuracy": 0.7388,
+          "val_sensitivity": 0.7353,
+          "val_specificity": 0.7424
+        },
+        "LR (L2)": {
+          "val_auc": 0.7578,
+          "val_accuracy": 0.7463,
+          "val_sensitivity": 0.7206,
+          "val_specificity": 0.7727
+        },
+        "SVC (RBF)": {
+          "val_auc": 0.7429,
+          "val_accuracy": 0.7239,
+          "val_sensitivity": 0.7059,
+          "val_specificity": 0.7424
+        },
+        "XGBoost": {
+          "val_auc": 0.7248,
+          "val_accuracy": 0.7015,
+          "val_sensitivity": 0.7353,
+          "val_specificity": 0.6667
+        },
+        "Random Forest": {
+          "val_auc": 0.7161,
+          "val_accuracy": 0.6866,
+          "val_sensitivity": 0.6912,
+          "val_specificity": 0.6818
+        }
+      },
+      "seed_1": {
+        "LR (No Penalty)": {
+          "val_auc": 0.768,
+          "val_accuracy": 0.694,
+          "val_sensitivity": 0.7059,
+          "val_specificity": 0.6818
+        },
+        "LR (L2)": {
+          "val_auc": 0.768,
+          "val_accuracy": 0.694,
+          "val_sensitivity": 0.7059,
+          "val_specificity": 0.6818
+        },
+        "SVC (RBF)": {
+          "val_auc": 0.7578,
+          "val_accuracy": 0.709,
+          "val_sensitivity": 0.6324,
+          "val_specificity": 0.7879
+        },
+        "XGBoost": {
+          "val_auc": 0.7484,
+          "val_accuracy": 0.6866,
+          "val_sensitivity": 0.7206,
+          "val_specificity": 0.6515
+        },
+        "Random Forest": {
+          "val_auc": 0.7513,
+          "val_accuracy": 0.694,
+          "val_sensitivity": 0.7059,
+          "val_specificity": 0.6818
+        }
+      },
+      "seed_2": {
+        "LR (No Penalty)": {
+          "val_auc": 0.7917,
+          "val_accuracy": 0.694,
+          "val_sensitivity": 0.7059,
+          "val_specificity": 0.6818
+        },
+        "LR (L2)": {
+          "val_auc": 0.7917,
+          "val_accuracy": 0.694,
+          "val_sensitivity": 0.7059,
+          "val_specificity": 0.6818
+        },
+        "SVC (RBF)": {
+          "val_auc": 0.785,
+          "val_accuracy": 0.709,
+          "val_sensitivity": 0.6324,
+          "val_specificity": 0.7879
+        },
+        "XGBoost": {
+          "val_auc": 0.7807,
+          "val_accuracy": 0.709,
+          "val_sensitivity": 0.6471,
+          "val_specificity": 0.7727
+        },
+        "Random Forest": {
+          "val_auc": 0.7571,
+          "val_accuracy": 0.7164,
+          "val_sensitivity": 0.7794,
+          "val_specificity": 0.6515
+        }
+      },
+      "seed_3": {
+        "LR (No Penalty)": {
+          "val_auc": 0.7623,
+          "val_accuracy": 0.7015,
+          "val_sensitivity": 0.8088,
+          "val_specificity": 0.5909
+        },
+        "LR (L2)": {
+          "val_auc": 0.7645,
+          "val_accuracy": 0.7015,
+          "val_sensitivity": 0.7794,
+          "val_specificity": 0.6212
+        },
+        "SVC (RBF)": {
+          "val_auc": 0.7255,
+          "val_accuracy": 0.7015,
+          "val_sensitivity": 0.7941,
+          "val_specificity": 0.6061
+        },
+        "XGBoost": {
+          "val_auc": 0.7395,
+          "val_accuracy": 0.6791,
+          "val_sensitivity": 0.6471,
+          "val_specificity": 0.7121
+        },
+        "Random Forest": {
+          "val_auc": 0.7333,
+          "val_accuracy": 0.6642,
+          "val_sensitivity": 0.6618,
+          "val_specificity": 0.6667
+        }
+      },
+      "seed_4": {
+        "LR (No Penalty)": {
+          "val_auc": 0.8115,
+          "val_accuracy": 0.7687,
+          "val_sensitivity": 0.8088,
+          "val_specificity": 0.7273
+        },
+        "LR (L2)": {
+          "val_auc": 0.8099,
+          "val_accuracy": 0.7687,
+          "val_sensitivity": 0.8088,
+          "val_specificity": 0.7273
+        },
+        "SVC (RBF)": {
+          "val_auc": 0.8008,
+          "val_accuracy": 0.7687,
+          "val_sensitivity": 0.8382,
+          "val_specificity": 0.697
+        },
+        "XGBoost": {
+          "val_auc": 0.8104,
+          "val_accuracy": 0.7761,
+          "val_sensitivity": 0.8529,
+          "val_specificity": 0.697
+        },
+        "Random Forest": {
+          "val_auc": 0.7919,
+          "val_accuracy": 0.7612,
+          "val_sensitivity": 0.7794,
+          "val_specificity": 0.7424
+        }
+      },
+      "seed_5": {
+        "LR (No Penalty)": {
+          "val_auc": 0.7172,
+          "val_accuracy": 0.694,
+          "val_sensitivity": 0.6618,
+          "val_specificity": 0.7273
+        },
+        "LR (L2)": {
+          "val_auc": 0.7204,
+          "val_accuracy": 0.694,
+          "val_sensitivity": 0.6618,
+          "val_specificity": 0.7273
+        },
+        "SVC (RBF)": {
+          "val_auc": 0.7032,
+          "val_accuracy": 0.694,
+          "val_sensitivity": 0.6912,
+          "val_specificity": 0.697
+        },
+        "XGBoost": {
+          "val_auc": 0.6979,
+          "val_accuracy": 0.6716,
+          "val_sensitivity": 0.6765,
+          "val_specificity": 0.6667
+        },
+        "Random Forest": {
+          "val_auc": 0.701,
+          "val_accuracy": 0.6866,
+          "val_sensitivity": 0.6618,
+          "val_specificity": 0.7121
+        }
+      },
+      "seed_6": {
+        "LR (No Penalty)": {
+          "val_auc": 0.8258,
+          "val_accuracy": 0.7612,
+          "val_sensitivity": 0.7206,
+          "val_specificity": 0.803
+        },
+        "LR (L2)": {
+          "val_auc": 0.83,
+          "val_accuracy": 0.7687,
+          "val_sensitivity": 0.7206,
+          "val_specificity": 0.8182
+        },
+        "SVC (RBF)": {
+          "val_auc": 0.8275,
+          "val_accuracy": 0.7612,
+          "val_sensitivity": 0.8235,
+          "val_specificity": 0.697
+        },
+        "XGBoost": {
+          "val_auc": 0.8075,
+          "val_accuracy": 0.7313,
+          "val_sensitivity": 0.6765,
+          "val_specificity": 0.7879
+        },
+        "Random Forest": {
+          "val_auc": 0.8215,
+          "val_accuracy": 0.7687,
+          "val_sensitivity": 0.6765,
+          "val_specificity": 0.8636
+        }
+      },
+      "seed_7": {
+        "LR (No Penalty)": {
+          "val_auc": 0.8474,
+          "val_accuracy": 0.806,
+          "val_sensitivity": 0.75,
+          "val_specificity": 0.8636
+        },
+        "LR (L2)": {
+          "val_auc": 0.8492,
+          "val_accuracy": 0.806,
+          "val_sensitivity": 0.75,
+          "val_specificity": 0.8636
+        },
+        "SVC (RBF)": {
+          "val_auc": 0.8436,
+          "val_accuracy": 0.8209,
+          "val_sensitivity": 0.7941,
+          "val_specificity": 0.8485
+        },
+        "XGBoost": {
+          "val_auc": 0.8398,
+          "val_accuracy": 0.791,
+          "val_sensitivity": 0.75,
+          "val_specificity": 0.8333
+        },
+        "Random Forest": {
+          "val_auc": 0.8391,
+          "val_accuracy": 0.791,
+          "val_sensitivity": 0.7941,
+          "val_specificity": 0.7879
+        }
+      },
+      "seed_8": {
+        "LR (No Penalty)": {
+          "val_auc": 0.8104,
+          "val_accuracy": 0.7388,
+          "val_sensitivity": 0.6912,
+          "val_specificity": 0.7879
+        },
+        "LR (L2)": {
+          "val_auc": 0.8104,
+          "val_accuracy": 0.7388,
+          "val_sensitivity": 0.6912,
+          "val_specificity": 0.7879
+        },
+        "SVC (RBF)": {
+          "val_auc": 0.7823,
+          "val_accuracy": 0.7239,
+          "val_sensitivity": 0.6765,
+          "val_specificity": 0.7727
+        },
+        "XGBoost": {
+          "val_auc": 0.7946,
+          "val_accuracy": 0.7239,
+          "val_sensitivity": 0.7353,
+          "val_specificity": 0.7121
+        },
+        "Random Forest": {
+          "val_auc": 0.793,
+          "val_accuracy": 0.709,
+          "val_sensitivity": 0.7059,
+          "val_specificity": 0.7121
+        }
+      },
+      "seed_9": {
+        "LR (No Penalty)": {
+          "val_auc": 0.801,
+          "val_accuracy": 0.7687,
+          "val_sensitivity": 0.7647,
+          "val_specificity": 0.7727
+        },
+        "LR (L2)": {
+          "val_auc": 0.8017,
+          "val_accuracy": 0.7687,
+          "val_sensitivity": 0.7647,
+          "val_specificity": 0.7727
+        },
+        "SVC (RBF)": {
+          "val_auc": 0.7865,
+          "val_accuracy": 0.7761,
+          "val_sensitivity": 0.7941,
+          "val_specificity": 0.7576
+        },
+        "XGBoost": {
+          "val_auc": 0.801,
+          "val_accuracy": 0.7388,
+          "val_sensitivity": 0.75,
+          "val_specificity": 0.7273
+        },
+        "Random Forest": {
+          "val_auc": 0.789,
+          "val_accuracy": 0.7537,
+          "val_sensitivity": 0.75,
+          "val_specificity": 0.7576
+        }
+      },
+      "seed_10": {
+        "LR (No Penalty)": {
+          "val_auc": 0.7482,
+          "val_accuracy": 0.6791,
+          "val_sensitivity": 0.6765,
+          "val_specificity": 0.6818
+        },
+        "LR (L2)": {
+          "val_auc": 0.7491,
+          "val_accuracy": 0.6791,
+          "val_sensitivity": 0.6765,
+          "val_specificity": 0.6818
+        },
+        "SVC (RBF)": {
+          "val_auc": 0.7273,
+          "val_accuracy": 0.694,
+          "val_sensitivity": 0.6324,
+          "val_specificity": 0.7576
+        },
+        "XGBoost": {
+          "val_auc": 0.7344,
+          "val_accuracy": 0.6791,
+          "val_sensitivity": 0.7353,
+          "val_specificity": 0.6212
+        },
+        "Random Forest": {
+          "val_auc": 0.7402,
+          "val_accuracy": 0.7164,
+          "val_sensitivity": 0.6324,
+          "val_specificity": 0.803
+        }
+      },
+      "seed_11": {
+        "LR (No Penalty)": {
+          "val_auc": 0.791,
+          "val_accuracy": 0.7239,
+          "val_sensitivity": 0.8088,
+          "val_specificity": 0.6364
+        },
+        "LR (L2)": {
+          "val_auc": 0.7914,
+          "val_accuracy": 0.7239,
+          "val_sensitivity": 0.8088,
+          "val_specificity": 0.6364
+        },
+        "SVC (RBF)": {
+          "val_auc": 0.7892,
+          "val_accuracy": 0.7313,
+          "val_sensitivity": 0.75,
+          "val_specificity": 0.7121
+        },
+        "XGBoost": {
+          "val_auc": 0.7995,
+          "val_accuracy": 0.7239,
+          "val_sensitivity": 0.7059,
+          "val_specificity": 0.7424
+        },
+        "Random Forest": {
+          "val_auc": 0.8026,
+          "val_accuracy": 0.7463,
+          "val_sensitivity": 0.7353,
+          "val_specificity": 0.7576
+        }
+      },
+      "seed_12": {
+        "LR (No Penalty)": {
+          "val_auc": 0.7502,
+          "val_accuracy": 0.709,
+          "val_sensitivity": 0.7059,
+          "val_specificity": 0.7121
+        },
+        "LR (L2)": {
+          "val_auc": 0.7558,
+          "val_accuracy": 0.7239,
+          "val_sensitivity": 0.7206,
+          "val_specificity": 0.7273
+        },
+        "SVC (RBF)": {
+          "val_auc": 0.7303,
+          "val_accuracy": 0.7164,
+          "val_sensitivity": 0.7206,
+          "val_specificity": 0.7121
+        },
+        "XGBoost": {
+          "val_auc": 0.7373,
+          "val_accuracy": 0.7164,
+          "val_sensitivity": 0.6618,
+          "val_specificity": 0.7727
+        },
+        "Random Forest": {
+          "val_auc": 0.7293,
+          "val_accuracy": 0.709,
+          "val_sensitivity": 0.6765,
+          "val_specificity": 0.7424
+        }
+      },
+      "seed_13": {
+        "LR (No Penalty)": {
+          "val_auc": 0.8367,
+          "val_accuracy": 0.791,
+          "val_sensitivity": 0.7206,
+          "val_specificity": 0.8636
+        },
+        "LR (L2)": {
+          "val_auc": 0.8365,
+          "val_accuracy": 0.791,
+          "val_sensitivity": 0.7206,
+          "val_specificity": 0.8636
+        },
+        "SVC (RBF)": {
+          "val_auc": 0.8258,
+          "val_accuracy": 0.7836,
+          "val_sensitivity": 0.7206,
+          "val_specificity": 0.8485
+        },
+        "XGBoost": {
+          "val_auc": 0.8196,
+          "val_accuracy": 0.791,
+          "val_sensitivity": 0.7206,
+          "val_specificity": 0.8636
+        },
+        "Random Forest": {
+          "val_auc": 0.8226,
+          "val_accuracy": 0.7687,
+          "val_sensitivity": 0.7353,
+          "val_specificity": 0.803
+        }
+      },
+      "seed_14": {
+        "LR (No Penalty)": {
+          "val_auc": 0.7607,
+          "val_accuracy": 0.7239,
+          "val_sensitivity": 0.75,
+          "val_specificity": 0.697
+        },
+        "LR (L2)": {
+          "val_auc": 0.7643,
+          "val_accuracy": 0.7239,
+          "val_sensitivity": 0.7059,
+          "val_specificity": 0.7424
+        },
+        "SVC (RBF)": {
+          "val_auc": 0.7464,
+          "val_accuracy": 0.7239,
+          "val_sensitivity": 0.7206,
+          "val_specificity": 0.7273
+        },
+        "XGBoost": {
+          "val_auc": 0.7426,
+          "val_accuracy": 0.709,
+          "val_sensitivity": 0.6471,
+          "val_specificity": 0.7727
+        },
+        "Random Forest": {
+          "val_auc": 0.7565,
+          "val_accuracy": 0.7313,
+          "val_sensitivity": 0.7647,
+          "val_specificity": 0.697
+        }
+      },
+      "seed_15": {
+        "LR (No Penalty)": {
+          "val_auc": 0.7382,
+          "val_accuracy": 0.6791,
+          "val_sensitivity": 0.6912,
+          "val_specificity": 0.6667
+        },
+        "LR (L2)": {
+          "val_auc": 0.7418,
+          "val_accuracy": 0.694,
+          "val_sensitivity": 0.6912,
+          "val_specificity": 0.697
+        },
+        "SVC (RBF)": {
+          "val_auc": 0.7077,
+          "val_accuracy": 0.694,
+          "val_sensitivity": 0.7059,
+          "val_specificity": 0.6818
+        },
+        "XGBoost": {
+          "val_auc": 0.7103,
+          "val_accuracy": 0.6716,
+          "val_sensitivity": 0.6618,
+          "val_specificity": 0.6818
+        },
+        "Random Forest": {
+          "val_auc": 0.7021,
+          "val_accuracy": 0.6642,
+          "val_sensitivity": 0.7353,
+          "val_specificity": 0.5909
+        }
+      },
+      "seed_16": {
+        "LR (No Penalty)": {
+          "val_auc": 0.7253,
+          "val_accuracy": 0.694,
+          "val_sensitivity": 0.6471,
+          "val_specificity": 0.7424
+        },
+        "LR (L2)": {
+          "val_auc": 0.725,
+          "val_accuracy": 0.694,
+          "val_sensitivity": 0.6471,
+          "val_specificity": 0.7424
+        },
+        "SVC (RBF)": {
+          "val_auc": 0.6956,
+          "val_accuracy": 0.6866,
+          "val_sensitivity": 0.75,
+          "val_specificity": 0.6212
+        },
+        "XGBoost": {
+          "val_auc": 0.7228,
+          "val_accuracy": 0.694,
+          "val_sensitivity": 0.7794,
+          "val_specificity": 0.6061
+        },
+        "Random Forest": {
+          "val_auc": 0.715,
+          "val_accuracy": 0.6866,
+          "val_sensitivity": 0.7206,
+          "val_specificity": 0.6515
+        }
+      },
+      "seed_17": {
+        "LR (No Penalty)": {
+          "val_auc": 0.8195,
+          "val_accuracy": 0.7612,
+          "val_sensitivity": 0.7206,
+          "val_specificity": 0.803
+        },
+        "LR (L2)": {
+          "val_auc": 0.8197,
+          "val_accuracy": 0.7612,
+          "val_sensitivity": 0.7206,
+          "val_specificity": 0.803
+        },
+        "SVC (RBF)": {
+          "val_auc": 0.8162,
+          "val_accuracy": 0.7537,
+          "val_sensitivity": 0.7647,
+          "val_specificity": 0.7424
+        },
+        "XGBoost": {
+          "val_auc": 0.8093,
+          "val_accuracy": 0.7388,
+          "val_sensitivity": 0.75,
+          "val_specificity": 0.7273
+        },
+        "Random Forest": {
+          "val_auc": 0.8037,
+          "val_accuracy": 0.7463,
+          "val_sensitivity": 0.7353,
+          "val_specificity": 0.7576
+        }
+      },
+      "seed_18": {
+        "LR (No Penalty)": {
+          "val_auc": 0.7164,
+          "val_accuracy": 0.6791,
+          "val_sensitivity": 0.7206,
+          "val_specificity": 0.6364
+        },
+        "LR (L2)": {
+          "val_auc": 0.7177,
+          "val_accuracy": 0.6791,
+          "val_sensitivity": 0.7206,
+          "val_specificity": 0.6364
+        },
+        "SVC (RBF)": {
+          "val_auc": 0.7016,
+          "val_accuracy": 0.6567,
+          "val_sensitivity": 0.6471,
+          "val_specificity": 0.6667
+        },
+        "XGBoost": {
+          "val_auc": 0.6861,
+          "val_accuracy": 0.6567,
+          "val_sensitivity": 0.5588,
+          "val_specificity": 0.7576
+        },
+        "Random Forest": {
+          "val_auc": 0.6898,
+          "val_accuracy": 0.6418,
+          "val_sensitivity": 0.6471,
+          "val_specificity": 0.6364
+        }
+      },
+      "seed_19": {
+        "LR (No Penalty)": {
+          "val_auc": 0.783,
+          "val_accuracy": 0.7388,
+          "val_sensitivity": 0.6765,
+          "val_specificity": 0.803
+        },
+        "LR (L2)": {
+          "val_auc": 0.7836,
+          "val_accuracy": 0.7313,
+          "val_sensitivity": 0.6765,
+          "val_specificity": 0.7879
+        },
+        "SVC (RBF)": {
+          "val_auc": 0.2547,
+          "val_accuracy": 0.3881,
+          "val_sensitivity": 0.6912,
+          "val_specificity": 0.0758
+        },
+        "XGBoost": {
+          "val_auc": 0.7628,
+          "val_accuracy": 0.7239,
+          "val_sensitivity": 0.6176,
+          "val_specificity": 0.8333
+        },
+        "Random Forest": {
+          "val_auc": 0.7647,
+          "val_accuracy": 0.7313,
+          "val_sensitivity": 0.6029,
+          "val_specificity": 0.8636
+        }
+      }
+    }
+  }
+}

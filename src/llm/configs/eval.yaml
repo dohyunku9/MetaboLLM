@@ -1,0 +1,37 @@
+# Evaluation Configuration
+# ========================
+# Generates LLM responses for test data and saves to JSONL files.
+# Supports both local models and API-based models (future).
+
+# Model settings
+model_id: Qwen/Qwen3-4B-Instruct-2507
+checkpoint_path: null  # Path to LoRA checkpoint (null = base model)
+
+# Data settings (must match training for consistency)
+seed: 42
+task_sampling:
+  formula_mcqa: 1000
+  formula_short: 1000
+  name_mcqa: 1000
+  name_short: 1000
+  compound_description: 2000
+  pathway_description: 2000
+test_train_ratio: 0.1
+
+# Generation settings
+max_new_tokens: 512
+temperature: 0  # 0 = greedy decoding (do_sample=False)
+
+# Output settings
+output_dir: results/llm/responses/simple
+
+# Attention implementation
+# - null: Auto-select best available (recommended)
+# - flash_attention_2: Faster, requires flash-attn package and Ampere+ GPU (A100, H100)
+# - sdpa: PyTorch native scaled dot product attention (V100+)
+# - eager: Standard attention (slowest)
+attn_implementation: null
+
+# API settings (for api/ prefix models like api/gpt-5-mini-2025-08-07)
+max_retries: 3           # Max retry attempts for API calls
+reasoning_effort: null   # GPT-5 reasoning effort (low/medium/high/null)

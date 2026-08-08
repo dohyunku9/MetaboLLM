@@ -1,0 +1,47 @@
+# Continued Pretraining (CPT) Configuration
+# ==========================================
+# Paths (HF_CACHE, CPT_DATA_FILE, etc.) are loaded from .env
+
+# Model
+model_id: Qwen/Qwen3-4B-Instruct-2507
+
+
+# Training hyperparameters
+learning_rate: 3e-5
+epochs: 2
+batch_size: 4
+grad_accum: 4
+max_seq_length: 1536
+warmup_ratio: 0.05
+save_steps: 5000
+logging_steps: 50
+gradient_checkpointing: false
+
+# QLoRA (4-bit quantization)
+# - Reduces model memory ~4x (bf16 → 4bit)
+# - Requires bitsandbytes library
+use_qlora: false
+
+# DataLoader settings
+dataloader_num_workers: 4
+dataloader_pin_memory: true
+
+# Attention implementation
+attn_implementation: flash_attention_2
+
+# LoRA configuration
+lora_r: 32
+lora_alpha: 64
+lora_dropout: 0.0
+lora_target_modules:
+  - q_proj
+  - k_proj
+  - v_proj
+  - o_proj
+  - up_proj
+  - down_proj
+  - gate_proj
+
+# Data split (same convention as run_instruct)
+eval_ratio: 0.01
+seed: 42
